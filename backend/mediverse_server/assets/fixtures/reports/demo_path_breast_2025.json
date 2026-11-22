@@ -1,0 +1,43 @@
+{
+  "fixtureKey": "demo_path_breast_2025",
+  "assignedSyntheaPatientId": "58f37490-01a9-612b-1c95-e1f83c5cab6a",
+  "assignmentNote": "Synthetic demo report written for MediVerse 3D and explicitly assigned to this fictional Synthea patient. Not derived from Synthea data.",
+  "title": "Breast core biopsy pathology (synthetic demo)",
+  "reportType": "pathology",
+  "reportDate": "2025-01-14",
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nSpecimen: Left breast core biopsy.\nReport date: 2025-01-14.\nDiagnosis: Invasive ductal carcinoma of the left breast, upper outer quadrant, histologic grade 2, pathologic Stage IIA.\nNo metastatic sites are described in this report.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "pathology",
+    "report_date": "2025-01-14",
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "cancer",
+        "organ": "breast",
+        "finding_code": "cancer_primary_site",
+        "diagnostic_status": "confirmed",
+        "laterality": "left",
+        "site_description": "upper outer quadrant",
+        "reported_grade": "2",
+        "reported_stage": "IIA",
+        "method": "pathology",
+        "evidence": {
+          "quote": "Invasive ductal carcinoma of the left breast, upper outer quadrant, histologic grade 2, pathologic Stage IIA.",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "sceneId": "CANCER_PRIMARY_SITE_MARKER",
+    "parameters": {
+      "anchor": "left_breast",
+      "reportedStage": "IIA"
+    },
+    "forbiddenParameters": [
+      "secondaryAnchors"
+    ],
+    "allQuotesVerified": true
+  }
+}

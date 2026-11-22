@@ -1,0 +1,17 @@
+### Editable personal details and measurements for a patient profile.
+### Never used to alter the 3D anatomy.
+class: PatientProfile
+table: patient_profile
+fields:
+  patientId: int, relation(parent=patient, onDelete=Cascade)
+  ownerId: String
+  heightCm: double?
+  weightKg: double?
+  bloodGroup: String?
+  conditions: String?
+  allergies: String?
+  updatedAt: DateTime
+indexes:
+  patient_profile_patient_idx:
+    fields: patientId
+    unique: true

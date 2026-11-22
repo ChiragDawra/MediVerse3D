@@ -1,0 +1,40 @@
+{
+  "fixtureKey": "demo_ct_chest_2025",
+  "assignedSyntheaPatientId": "58f37490-01a9-612b-1c95-e1f83c5cab6a",
+  "assignmentNote": "Synthetic demo report written for MediVerse 3D and explicitly assigned to this fictional Synthea patient. Not derived from Synthea data.",
+  "title": "CT chest (synthetic demo)",
+  "reportType": "ct",
+  "reportDate": "2025-08-05",
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nExamination: CT chest with contrast.\nReport date: 2025-08-05.\nFindings: A 9 mm nodule in the right upper lobe is suspicious for malignancy. Tissue sampling is recommended.\nImpression: Right upper lobe nodule, suspicious, not confirmed.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "ct",
+    "report_date": "2025-08-05",
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "cancer",
+        "organ": "lung",
+        "finding_code": "cancer_suspected",
+        "diagnostic_status": "suspected",
+        "laterality": "right",
+        "site_description": "right upper lobe",
+        "method": "ct",
+        "evidence": {
+          "quote": "A 9 mm nodule in the right upper lobe is suspicious for malignancy.",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "sceneId": "UNSUPPORTED_TEXT_ONLY",
+    "labelsContain": [
+      "not a confirmed cancer"
+    ],
+    "forbiddenParameters": [
+      "anchor"
+    ],
+    "allQuotesVerified": true
+  }
+}

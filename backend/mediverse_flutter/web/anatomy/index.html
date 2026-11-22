@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediVerse anatomy viewer</title>
+<style>
+  :root { --panel: rgba(18, 26, 32, .82); --text: #e6edf0; --muted: #9fb0b8; --current: #2dd4bf; --past: #7c8db5; --amber: #f5b041; }
+  html, body { margin: 0; height: 100%; color: var(--text); font: 12px/1.4 Inter, system-ui, sans-serif; overflow: hidden;
+    background: radial-gradient(120% 90% at 50% 35%, #1b2a33 0%, #10171c 55%, #0b1013 100%); }
+  #stage { position: absolute; inset: 0; }
+  #status { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); padding: 16px; text-align: center; }
+  #legend { position: absolute; left: 12px; bottom: 30px; background: var(--panel); border-radius: 10px; padding: 6px 10px; display: flex; gap: 12px; pointer-events: none; }
+  #legend span::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: middle; background: var(--c); box-shadow: 0 0 6px var(--c); }
+  #note { position: absolute; left: 12px; bottom: 56px; max-width: min(320px, calc(100% - 24px)); background: var(--panel); border-radius: 10px; padding: 8px 10px; pointer-events: none; display: none; }
+  #note b { color: var(--current); font-weight: 600; }
+  #note .warn { color: var(--amber); }
+  #tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid rgba(255,255,255,.12); border-radius: 6px; padding: 3px 7px; display: none; white-space: nowrap; }
+  #disclaimer { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; color: var(--muted); font-size: 11px; pointer-events: none; }
+  .marker { position: absolute; transform: translate(-50%, -140%); background: var(--panel); border: 1px solid var(--current); border-radius: 6px; padding: 2px 6px; font-size: 11px; white-space: nowrap; pointer-events: none; }
+  .marker.past { border-color: var(--past); opacity: .85; }
+  .marker.uncertain { border-color: var(--amber); }
+  #xsection { position: absolute; right: 12px; top: 12px; width: 156px; background: var(--panel); border-radius: 10px; padding: 8px; display: none; color: var(--muted); font-size: 11px; }
+  #xsection svg { display: block; margin: 0 auto 4px; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/three.module.js",
+  "three/addons/": "./vendor/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="status">Loading anatomy…</div>
+<div id="note"></div>
+<div id="tip"></div>
+<div id="legend"><span style="--c: var(--current)">Current report</span><span style="--c: var(--past)">Past reports</span><span style="--c: var(--amber)">Uncertain</span></div>
+<div id="xsection">
+  <svg width="120" height="64" viewBox="0 0 120 64" aria-hidden="true">
+    <circle cx="30" cy="32" r="24" fill="none" stroke="#d98b8b" stroke-width="6"/><circle cx="30" cy="32" r="16" fill="#5b1f1f"/>
+    <circle cx="90" cy="32" r="24" fill="none" stroke="#d98b8b" stroke-width="6"/><circle cx="90" cy="32" r="16" fill="#e8c36a"/><circle cx="90" cy="32" r="7" fill="#5b1f1f"/>
+  </svg>
+  <div>Conceptual cross-section: open vs narrowed artery. Not your vessel; position on the heart is approximate.</div>
+</div>
+<div id="disclaimer">Illustrative anatomy — not a patient-specific reconstruction.</div>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>

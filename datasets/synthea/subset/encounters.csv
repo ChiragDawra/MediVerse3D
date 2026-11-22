@@ -1,0 +1,274 @@
+Id,START,STOP,PATIENT,ENCOUNTERCLASS,CODE,DESCRIPTION,REASONCODE,REASONDESCRIPTION
+58f37490-01a9-612b-3b00-5a25ed45c743,2006-06-13T09:02:48Z,2006-06-13T09:59:00Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,wellness,162673000,General examination of patient (procedure),,
+58f37490-01a9-612b-727a-f676eb41d0dc,2010-06-22T09:02:48Z,2010-06-22T10:02:21Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,wellness,162673000,General examination of patient (procedure),,
+58f37490-01a9-612b-a0a1-46c64de4a4a5,2016-06-28T09:02:48Z,2016-06-28T09:36:11Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,wellness,162673000,General examination of patient (procedure),,
+58f37490-01a9-612b-d555-b03a0f69dc65,2018-09-15T09:02:48Z,2018-09-15T10:02:48Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,emergency,50849002,Emergency room admission (procedure),312608009,Laceration - injury (disorder)
+58f37490-01a9-612b-8213-1f9fccad0219,2018-11-27T09:02:48Z,2018-11-27T09:17:48Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,ambulatory,424441002,Prenatal initial visit (regime/therapy),72892002,Normal pregnancy (finding)
+58f37490-01a9-612b-0f7c-2e74096308ad,2019-01-02T11:02:48Z,2019-01-02T11:17:48Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,ambulatory,424619006,Prenatal visit (regime/therapy),79586000,Tubal pregnancy (disorder)
+58f37490-01a9-612b-22f0-52427533fba7,2019-07-02T09:02:48Z,2019-07-02T09:33:06Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,wellness,162673000,General examination of patient (procedure),,
+58f37490-01a9-612b-4f7d-c2c441c50b67,2022-07-05T09:02:48Z,2022-07-05T09:32:52Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,wellness,162673000,General examination of patient (procedure),,
+58f37490-01a9-612b-b797-6b2f80fbf335,2023-12-29T09:47:18Z,2023-12-29T10:45:34Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,outpatient,698314001,Consultation for treatment (procedure),183996000,Sterilization requested (situation)
+58f37490-01a9-612b-82d6-b1ef82338d9b,2024-01-08T10:45:34Z,2024-01-09T10:45:34Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,inpatient,305408004,Admission to surgical department (procedure),183996000,Sterilization requested (situation)
+58f37490-01a9-612b-16eb-7723bf23cba3,2025-07-08T09:02:48Z,2025-07-08T09:35:11Z,58f37490-01a9-612b-1c95-e1f83c5cab6a,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-7273-d4c77622b38e,1972-08-19T05:46:21Z,1972-08-23T04:44:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,inpatient,185347001,Encounter for problem (procedure),74400008,Appendicitis (disorder)
+e3615b56-2b1a-5851-b19e-3b67835db97c,1976-01-31T05:46:21Z,1976-01-31T06:38:16Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-6258-a961a1539e62,1994-11-26T05:46:21Z,1994-11-26T06:46:04Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-a8df-8063b55d7d08,1995-02-25T05:46:21Z,1995-02-25T06:21:13Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-b147-25df21d86afd,1995-03-18T05:46:21Z,1995-03-18T06:01:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),90560007,Gout
+e3615b56-2b1a-5851-2162-65dce37303e3,1997-12-13T05:46:21Z,1997-12-13T06:24:44Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-e62d-6806c89e1f4a,1999-12-18T05:46:21Z,1999-12-18T06:44:33Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-73ff-8670bcb5f138,2001-12-29T05:46:21Z,2001-12-29T06:35:10Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-6266-70f0dbc95979,2009-10-31T05:46:21Z,2009-10-31T06:16:31Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-d6b8-3cbc40b8a7a5,2011-11-12T05:46:21Z,2011-11-12T06:58:25Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),37320007,Loss of teeth (disorder)
+e3615b56-2b1a-5851-895f-da4c0acfca9d,2011-11-26T05:46:21Z,2011-11-26T06:44:27Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-b80b-1332dbc3f666,2012-11-12T05:46:21Z,2012-11-12T06:01:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),239873007,Osteoarthritis of knee (disorder)
+e3615b56-2b1a-5851-065b-f8cf03be2ce2,2016-01-30T05:46:21Z,2016-01-30T06:20:47Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-56cc-4e99bcaee590,2016-06-18T05:46:21Z,2016-06-18T06:32:55Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-4f0f-f6d119f85691,2016-10-15T05:46:21Z,2016-10-15T06:32:36Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-5d79-14fe60bf634f,2016-11-26T05:46:21Z,2016-11-26T06:34:40Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-9000-c06f90c67b0a,2016-12-10T05:46:21Z,2016-12-10T06:26:42Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-4c2b-2759869fd53e,2017-01-21T05:46:21Z,2017-01-21T06:20:43Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-c668-7e900c6785f7,2017-02-18T05:46:21Z,2017-02-18T06:32:32Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-52ea-87f0d8c2aea4,2017-03-25T05:46:21Z,2017-03-25T06:41:14Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-7187-63e1576b0174,2017-04-08T05:46:21Z,2017-04-08T06:41:10Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-a462-435765751cb0,2017-04-22T05:46:21Z,2017-04-22T06:32:13Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-0133-9aa2aecdb633,2017-05-20T05:46:21Z,2017-05-20T06:17:12Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-5bf3-0b4b694e0f31,2017-06-24T05:46:21Z,2017-06-24T06:44:44Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-532e-b92fda361d3d,2017-09-16T05:46:21Z,2017-09-16T06:45:03Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-f599-8741aab39147,2017-09-30T05:46:21Z,2017-09-30T12:59:34Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),66383009,Gingivitis (disorder)
+e3615b56-2b1a-5851-9bac-3fd215eb3fff,2017-12-07T06:59:24Z,2017-12-07T07:46:23Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),275978004,Screening for malignant neoplasm of colon (procedure)
+e3615b56-2b1a-5851-c0f0-36a49d04bf26,2017-12-16T05:46:21Z,2017-12-16T06:21:09Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-d919-6563ca232b92,2018-02-17T05:46:21Z,2018-02-17T06:21:54Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-3bc4-fff5f3ebe223,2018-03-17T05:46:21Z,2018-03-17T06:43:14Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-35dc-16e37082c188,2018-03-31T05:46:21Z,2018-03-31T06:17:37Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-4a2a-9af0edefa63a,2018-04-04T21:03:20Z,2018-04-04T21:18:20Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185345009,Encounter for symptom (procedure),10509002,Acute bronchitis (disorder)
+e3615b56-2b1a-5851-3d79-3bf7f3ff5038,2018-04-14T05:46:21Z,2018-04-14T06:46:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,emergency,50849002,Emergency room admission (procedure),,
+e3615b56-2b1a-5851-d6b1-638a00328104,2018-05-19T05:46:21Z,2018-05-19T06:34:40Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-bc89-a5a2b799a11b,2018-06-02T05:46:21Z,2018-06-02T06:44:04Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-0110-be701e1ee471,2018-07-14T05:46:21Z,2018-07-14T06:40:14Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-b503-37c5907b099c,2018-08-18T05:46:21Z,2018-08-18T06:17:42Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-c58a-60e5d7ec61f5,2018-09-01T05:46:21Z,2018-09-01T09:14:59Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),103697008,Patient referral for dental care (procedure)
+e3615b56-2b1a-5851-7a52-e1dd89968f41,2018-09-15T05:46:21Z,2018-09-15T06:31:14Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-f540-a207f8c9e39c,2018-11-03T05:46:21Z,2018-11-03T06:42:54Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-5e43-7f31e24b9eb2,2018-11-30T20:46:21Z,2018-11-30T21:01:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185345009,Encounter for symptom (procedure),43878008,Streptococcal sore throat (disorder)
+e3615b56-2b1a-5851-97d5-fd8e8d6bd3ba,2018-12-08T05:46:21Z,2018-12-08T06:37:58Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-d87e-a9da89b2ccb2,2019-02-02T05:46:21Z,2019-02-02T06:42:13Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-b91e-d9ec3c8b9132,2019-02-16T05:46:21Z,2019-02-16T12:10:13Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),66383009,Gingivitis (disorder)
+e3615b56-2b1a-5851-bd40-8d62e03f3278,2019-03-02T05:46:21Z,2019-03-02T06:24:45Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-a21b-70882e495231,2019-04-06T05:46:21Z,2019-04-06T06:34:04Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-0f1f-f3eeec66b7e3,2019-06-08T05:46:21Z,2019-06-08T06:30:26Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-9840-1c59cc88d440,2019-06-22T05:46:21Z,2019-06-22T12:17:44Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),103697008,Patient referral for dental care (procedure)
+e3615b56-2b1a-5851-f087-1e10fbf3f178,2019-07-13T05:46:21Z,2019-07-13T06:18:08Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-32b0-d961749a6201,2019-08-10T05:46:21Z,2019-08-10T06:20:13Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-41c7-511d8850817c,2019-11-09T05:46:21Z,2019-11-09T06:21:24Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-1fbd-45522652ce1e,2019-12-07T05:46:21Z,2019-12-07T06:41:48Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-7eef-f6bd0e9381bd,2020-02-08T05:46:21Z,2020-02-08T06:39:07Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-5f78-1a40dfde2c95,2020-03-07T05:46:21Z,2020-03-07T06:30:30Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-4963-e35ef3a22116,2020-04-11T05:46:21Z,2020-04-11T06:26:55Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-f0d6-98a6bf1d43c8,2020-05-09T05:46:21Z,2020-05-09T06:24:24Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-6c0d-56840df92589,2020-06-06T05:46:21Z,2020-06-06T06:44:33Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-057e-fe21f0aa44d8,2020-07-04T05:46:21Z,2020-07-04T06:17:58Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-f261-5c9f34fda34d,2020-08-08T05:46:21Z,2020-08-08T06:18:42Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-b6e3-e4a7f4816231,2020-09-05T05:46:21Z,2020-09-05T06:33:19Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-7852-b769fd334c75,2020-09-19T05:46:21Z,2020-09-19T06:45:44Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-5f35-8cbfd864ae60,2020-10-03T05:46:21Z,2020-10-03T06:17:54Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-e55a-e03b0cb8e52a,2020-10-10T05:46:21Z,2020-10-10T09:38:06Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),103697008,Patient referral for dental care (procedure)
+e3615b56-2b1a-5851-da75-6df2352970b6,2020-10-31T05:46:21Z,2020-10-31T06:38:06Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-8d02-65b868bc5b76,2020-12-05T05:46:21Z,2020-12-05T06:44:00Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-677b-2ff2c1af2453,2021-01-02T05:46:21Z,2021-01-02T06:19:04Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-70f9-507d133c18e9,2021-02-20T05:46:21Z,2021-02-20T06:45:06Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-6f24-806bd6c2caa8,2021-03-06T05:46:21Z,2021-03-06T06:23:38Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-02f5-6c338ca4cf95,2021-04-03T05:46:21Z,2021-04-03T06:22:04Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-8368-5bf88cb571fd,2021-04-17T05:46:21Z,2021-04-17T06:20:57Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-8742-ab02e29fc898,2021-05-08T05:46:21Z,2021-05-08T06:37:35Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-4514-b440ecd3efd2,2021-05-22T05:46:21Z,2021-05-22T11:26:49Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),66383009,Gingivitis (disorder)
+e3615b56-2b1a-5851-add3-33243e0d6d28,2021-06-05T05:46:21Z,2021-06-05T06:38:58Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-21d5-292bcf3d03b6,2021-06-19T05:46:21Z,2021-06-19T08:55:49Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),103697008,Patient referral for dental care (procedure)
+e3615b56-2b1a-5851-2d66-2416a8bf8321,2021-07-03T05:46:21Z,2021-07-03T06:16:59Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-b339-f483acf878dd,2021-07-17T05:46:21Z,2021-07-17T12:00:26Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),103697008,Patient referral for dental care (procedure)
+e3615b56-2b1a-5851-1b8f-b1ddf3b7882b,2021-08-21T05:46:21Z,2021-08-21T06:25:36Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-e5b5-cf80dcefe8a2,2021-08-28T05:46:21Z,2021-08-28T06:01:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-4de1-17cf6fad9baa,2021-09-25T05:46:21Z,2021-09-25T06:43:31Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-07c5-c617fce3885f,2021-10-30T05:46:21Z,2021-10-30T06:44:28Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-6693-feb833ec70ae,2021-11-06T05:46:21Z,2021-11-06T06:01:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-fa42-75a628d0a7a3,2021-11-13T05:46:21Z,2021-11-13T09:16:27Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),66383009,Gingivitis (disorder)
+e3615b56-2b1a-5851-038f-2a17f63af461,2021-11-27T05:46:21Z,2021-11-27T06:37:24Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-3b9d-df5211687856,2021-12-11T05:46:21Z,2021-12-11T11:38:41Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),66383009,Gingivitis (disorder)
+e3615b56-2b1a-5851-ac7d-013470085aae,2021-12-25T05:46:21Z,2021-12-25T06:36:02Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-7d53-7f3923987a46,2022-01-29T05:46:21Z,2022-01-29T06:18:06Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-bf95-eb39c9ee0fd4,2022-02-12T05:46:21Z,2022-02-12T06:33:23Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-87bd-a0f4476c6eba,2022-03-05T05:46:21Z,2022-03-05T06:24:42Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-514f-30f914062c02,2022-04-02T05:46:21Z,2022-04-02T06:31:11Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-9312-5dfead45b3e8,2022-04-30T05:46:21Z,2022-04-30T06:29:18Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-4c62-0cecfd7e1562,2022-05-28T05:46:21Z,2022-05-28T06:40:36Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-c66f-b1f811b6ad75,2022-06-25T05:46:21Z,2022-06-25T06:32:55Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-2199-5d4d217b037f,2022-07-23T05:46:21Z,2022-07-23T06:21:36Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-8a81-3e27e41c57d5,2022-09-10T05:46:21Z,2022-09-10T06:23:15Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-7cce-142554c3eff6,2022-09-24T05:46:21Z,2022-09-24T06:40:16Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-15f8-2ef4e289a042,2022-10-22T05:46:21Z,2022-10-22T06:43:04Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-75e9-ba3c24cbeca0,2022-11-19T05:46:21Z,2022-11-19T06:40:12Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-1f8d-99bd68c30028,2022-11-26T05:46:21Z,2022-11-26T06:01:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-b9b0-8e55e8904465,2022-12-24T05:46:21Z,2022-12-24T06:38:41Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-f8e1-0b96172dda3a,2023-01-21T05:46:21Z,2023-01-21T06:36:36Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-872c-6672ad7d7974,2023-02-18T05:46:21Z,2023-02-18T06:18:39Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-cece-045f47ce219f,2023-03-25T05:46:21Z,2023-03-25T06:39:40Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-f325-c83861ffba07,2023-04-22T05:46:21Z,2023-04-22T06:27:33Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-b39f-10bc61cc0da5,2023-04-29T08:34:21Z,2023-04-29T08:49:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-5c29-30f9a6766594,2023-05-13T05:46:21Z,2023-05-13T06:17:30Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-a485-8bd2524f4bf4,2023-05-30T12:11:21Z,2023-05-30T12:26:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-a997-185b42d87ec8,2023-06-30T14:55:21Z,2023-06-30T15:10:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-70a0-119177d12b15,2023-07-14T05:46:21Z,2023-07-14T06:23:27Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-20e2-9d88e7e501ab,2023-08-05T05:46:21Z,2023-08-05T06:33:52Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-5b69-0c5d932d7c28,2023-08-12T07:54:21Z,2023-08-12T08:09:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-bdb6-a7121692541d,2023-08-26T05:46:21Z,2023-08-26T06:27:00Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-7153-0207e6decae9,2023-09-16T05:46:21Z,2023-09-16T06:38:13Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-0427-45fbf9d95ae1,2023-09-23T09:03:21Z,2023-09-23T09:18:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-afe1-94981e44e760,2023-10-21T05:46:21Z,2023-10-21T06:29:24Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-9c9f-76da2b8b7bad,2023-10-28T09:28:21Z,2023-10-28T09:43:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-9c0f-9d670e9864c7,2023-12-02T05:46:21Z,2023-12-02T06:28:30Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-354c-4c00d51bbaea,2023-12-09T09:27:21Z,2023-12-09T09:42:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-39c0-0cbf13eda130,2023-12-23T05:46:21Z,2023-12-23T06:26:56Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-611b-cd59a3a84e7f,2024-01-09T12:49:21Z,2024-01-09T13:04:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-7797-c5d8aa446da1,2024-01-20T05:46:21Z,2024-01-20T06:24:12Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-632c-c36f141d3387,2024-02-08T21:27:21Z,2024-02-08T21:42:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-ff48-81f1d32f3af8,2024-03-02T05:46:21Z,2024-03-02T06:26:15Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-126e-18d003606359,2024-03-12T11:40:21Z,2024-03-12T11:55:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-ec5b-7f22063bf11e,2024-03-23T05:46:21Z,2024-03-23T06:40:44Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-451c-d1ba51949238,2024-03-30T05:46:21Z,2024-03-30T13:19:02Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),66383009,Gingivitis (disorder)
+e3615b56-2b1a-5851-8f2e-8f42b38e2457,2024-04-12T13:34:21Z,2024-04-12T13:49:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-dc85-8031ae0ea91c,2024-04-20T05:46:21Z,2024-04-20T06:18:45Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-e638-da543a234027,2024-05-18T05:46:21Z,2024-05-18T06:34:34Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-cdc0-6a04fb86918a,2024-05-25T08:58:21Z,2024-05-25T09:13:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-0116-677a387b970d,2024-06-25T11:46:21Z,2024-06-25T12:01:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-f2c9-3f62b0e90c18,2024-07-13T05:46:21Z,2024-07-13T06:35:34Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-687e-5c7d03cdd52e,2024-07-26T15:20:21Z,2024-07-26T15:35:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-6369-f4be19bfac14,2024-07-30T13:45:05Z,2024-07-30T19:00:38Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),414545008,Ischemic heart disease (disorder)
+e3615b56-2b1a-5851-4a33-d0203614884e,2024-08-10T05:46:21Z,2024-08-10T06:39:00Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-9e09-e17a77e8f940,2024-09-07T09:06:21Z,2024-09-07T09:21:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-11f6-9f4b4e5ee8e9,2024-09-28T05:46:21Z,2024-09-28T06:36:05Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-360a-3d0d9ae5099a,2024-10-08T11:23:21Z,2024-10-08T11:38:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-4c6f-5be07f54dc42,2024-10-19T05:46:21Z,2024-10-19T06:33:45Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-7262-9eee8c684fa5,2024-11-09T05:46:21Z,2024-11-09T06:41:55Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-ffad-af44af28f264,2024-11-16T05:46:21Z,2024-11-16T09:22:33Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185349003,Encounter for check up (procedure),66383009,Gingivitis (disorder)
+e3615b56-2b1a-5851-8962-40a8f27b7a24,2024-11-23T09:31:21Z,2024-11-23T09:46:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-e1a1-41762fa91891,2024-12-14T05:46:21Z,2024-12-14T06:26:04Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-c300-ad5a4e64a659,2024-12-24T12:57:21Z,2024-12-24T13:12:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-49a5-5f1a2f492d8a,2025-01-23T20:00:21Z,2025-01-23T20:15:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-5ea4-0866c53dfce8,2025-02-01T05:46:21Z,2025-02-01T06:46:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,emergency,50849002,Emergency room admission (procedure),,
+e3615b56-2b1a-5851-b24e-4539ad4b6d34,2025-02-08T05:46:21Z,2025-02-08T06:46:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,emergency,50849002,Emergency room admission (procedure),,
+e3615b56-2b1a-5851-5ffb-b14a0d1ca91d,2025-02-15T05:46:21Z,2025-02-15T06:25:12Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-90c9-fbc2bdb6953a,2025-03-01T05:46:21Z,2025-03-01T06:18:33Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-7bda-dc783c4e8330,2025-03-08T05:46:21Z,2025-03-08T06:46:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,emergency,50849002,Emergency room admission (procedure),,
+e3615b56-2b1a-5851-042d-fc782a9c64eb,2025-03-15T05:46:21Z,2025-03-15T06:17:40Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-7e62-b82db01a9914,2025-04-05T09:34:21Z,2025-04-05T09:49:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-3461-a0e7ac271af7,2025-04-12T05:46:21Z,2025-04-12T06:01:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185345009,Encounter for symptom (procedure),444814009,Viral sinusitis (disorder)
+e3615b56-2b1a-5851-3399-51f7a389c4e6,2025-04-19T05:46:21Z,2025-04-19T06:46:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,emergency,50849002,Emergency room admission (procedure),,
+e3615b56-2b1a-5851-b4bb-e48305c4bc4e,2025-05-05T17:02:21Z,2025-05-05T17:17:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-8ba3-3bec21514f68,2025-05-24T05:46:21Z,2025-05-24T06:38:38Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-226c-68f376931414,2025-06-06T15:12:21Z,2025-06-06T15:27:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-bbf4-bbea18ec1911,2025-06-28T05:46:21Z,2025-06-28T06:42:37Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-b25c-b239b07fc2b0,2025-07-08T10:01:21Z,2025-07-08T10:16:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-eaf0-b9cc2d90b70f,2025-07-19T05:46:21Z,2025-07-19T06:43:58Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-1cd0-95f165ad5f26,2025-08-09T05:46:21Z,2025-08-09T06:39:40Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-09b9-cd1481521f05,2025-08-16T08:34:21Z,2025-08-16T08:49:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-9e7c-a60f51b75d76,2025-09-15T15:32:21Z,2025-09-15T15:47:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-9820-bc322b1f73a4,2025-09-27T05:46:21Z,2025-09-27T06:16:29Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-c624-9566ac020c81,2025-10-18T07:53:21Z,2025-10-18T08:08:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-13ca-24eeb9953e95,2025-11-22T05:46:21Z,2025-11-22T06:26:12Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-4bef-de68aaf716ab,2025-11-29T08:22:21Z,2025-11-29T08:37:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-3981-c9acdec3a901,2026-01-03T05:46:21Z,2026-01-03T06:19:36Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-3544-1b0711ff7ebb,2026-01-10T07:48:21Z,2026-01-10T08:03:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-51f7-c0998447663b,2026-02-07T05:46:21Z,2026-02-07T06:23:36Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-ac83-52fda1d1f7d8,2026-02-14T08:40:21Z,2026-02-14T08:55:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-3816-dce78483bdeb,2026-03-07T05:46:21Z,2026-03-07T06:18:44Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-7d51-0f3c734ffe0f,2026-03-17T11:39:21Z,2026-03-17T11:54:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-6f2c-75d202f538af,2026-03-28T05:46:21Z,2026-03-28T06:22:18Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-6aeb-c7a0f6b2138e,2026-04-18T08:49:21Z,2026-04-18T09:04:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-5cba-cec9128036c2,2026-05-23T05:46:21Z,2026-05-23T06:28:44Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-bdb0-992a471c6189,2026-05-30T05:46:21Z,2026-05-30T06:01:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,wellness,162673000,General examination of patient (procedure),,
+e3615b56-2b1a-5851-45a6-5d2ed7a02075,2026-06-06T05:46:21Z,2026-06-06T06:18:06Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-a805-f104067e96c3,2026-06-13T09:07:21Z,2026-06-13T09:22:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-b0d7-684b0cab584f,2026-07-18T05:46:21Z,2026-07-18T06:35:34Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-4855-09cf15d7f5c5,2026-07-25T08:30:21Z,2026-07-25T08:45:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-a832-7ee443a60c35,2026-08-24T19:40:21Z,2026-08-24T19:55:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-7bc1-6a723ad6852e,2026-09-05T05:46:21Z,2026-09-05T06:25:14Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,outpatient,185349003,Encounter for check up (procedure),,
+e3615b56-2b1a-5851-3c42-c73a8c54d067,2026-10-03T09:10:21Z,2026-10-03T09:25:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+e3615b56-2b1a-5851-8430-5848a9bae98d,2026-10-31T05:46:21Z,2026-10-31T06:17:38Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,urgentcare,702927004,Urgent care clinic (environment),,
+e3615b56-2b1a-5851-6f88-7dc7ca40fbb4,2026-11-07T08:02:21Z,2026-11-07T08:17:21Z,e3615b56-2b1a-5851-15df-f62117e0d5cd,ambulatory,185347001,Encounter for problem (procedure),431857002,Chronic kidney disease stage 4 (disorder)
+985924a5-69ff-9c3b-bd46-d59c50797ce9,1970-12-11T10:17:08Z,1970-12-11T10:49:07Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-cfa8-ee5e2013db09,1974-12-20T10:17:08Z,1974-12-20T11:11:06Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-079f-4df03673f07a,1977-12-23T10:17:08Z,1977-12-23T10:58:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-2d3a-75601ea5868d,1990-01-05T10:17:08Z,1990-01-05T11:09:12Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-1568-5ea7bdaa77be,1998-11-06T10:17:08Z,1998-11-06T11:02:19Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-bb1e-b22b75f63e48,1999-11-12T10:17:08Z,1999-11-12T11:06:22Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-3109-7aac81f4d256,2000-11-17T10:17:08Z,2000-11-17T11:17:01Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-903b-6e7543e2305b,2009-11-17T10:17:08Z,2009-11-17T11:17:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,emergency,50849002,Emergency room admission (procedure),22298006,Myocardial infarction (disorder)
+985924a5-69ff-9c3b-8af9-54c7158d4e3b,2009-11-17T11:12:27Z,2009-11-19T01:28:13Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,inpatient,32485007,Hospital admission (procedure),401314000,Acute non-ST segment elevation myocardial infarction (disorder)
+985924a5-69ff-9c3b-a62d-c6d1d443c58e,2010-01-08T10:17:08Z,2010-01-08T10:58:32Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-5424-05f40b53013f,2011-01-14T10:17:08Z,2011-01-14T11:01:39Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-a4eb-2756b7d469a1,2011-08-16T13:45:43Z,2011-08-16T15:29:28Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,emergency,50849002,Emergency room admission (procedure),263172003,Fracture of mandible (disorder)
+985924a5-69ff-9c3b-8c68-d57bc2728065,2011-08-26T10:17:08Z,2011-08-26T14:06:27Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185349003,Encounter for check up (procedure),263172003,Fracture of mandible (disorder)
+985924a5-69ff-9c3b-34db-c8626e559764,2012-01-20T10:17:08Z,2012-01-20T11:04:59Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-60a0-c180511fedc3,2012-03-17T10:17:08Z,2012-03-17T11:40:44Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),6525002,Dependent drug abuse (disorder)
+985924a5-69ff-9c3b-c5f1-1a33ec014dd4,2012-10-17T11:37:40Z,2012-10-17T12:32:04Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185349003,Encounter for check up (procedure),275978004,Screening for malignant neoplasm of colon (procedure)
+985924a5-69ff-9c3b-20e9-657f8905ddd7,2012-10-22T11:40:44Z,2012-10-23T01:40:44Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,emergency,50849002,Emergency room admission (procedure),1149222004,Overdose (disorder)
+985924a5-69ff-9c3b-f721-1115df36bf0c,2013-01-25T10:17:08Z,2013-01-25T10:57:58Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-5572-75521f6f7e36,2014-01-31T10:17:08Z,2014-01-31T10:55:18Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-f4f2-a9bb8d388fa9,2014-02-02T10:17:08Z,2014-02-02T10:32:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185347001,Encounter for problem (procedure),82423001,Chronic pain (finding)
+985924a5-69ff-9c3b-44fd-b5fd59086162,2014-02-14T10:17:08Z,2014-02-14T15:30:01Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185349003,Encounter for check up (procedure),66383009,Gingivitis (disorder)
+985924a5-69ff-9c3b-3044-ccfc0008a9d4,2014-02-21T10:17:08Z,2014-02-21T11:40:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),37320007,Loss of teeth (disorder)
+985924a5-69ff-9c3b-88ff-35e3843e7c87,2014-03-07T10:17:08Z,2014-03-07T11:00:18Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185349003,Encounter for check up (procedure),68496003,Polyp of colon (disorder)
+985924a5-69ff-9c3b-5227-85240284d382,2014-03-12T01:45:18Z,2014-03-12T02:00:18Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),109838007,Overlapping malignant neoplasm of colon (disorder)
+985924a5-69ff-9c3b-7ac2-e4f86be7bf0c,2014-04-20T19:33:59Z,2014-04-20T19:48:59Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),109838007,Overlapping malignant neoplasm of colon (disorder)
+985924a5-69ff-9c3b-8fd9-17967742890c,2014-05-21T05:33:59Z,2014-05-21T05:48:59Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),109838007,Overlapping malignant neoplasm of colon (disorder)
+985924a5-69ff-9c3b-268e-76ab833f6ed3,2014-06-20T08:33:59Z,2014-06-20T08:48:59Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),109838007,Overlapping malignant neoplasm of colon (disorder)
+985924a5-69ff-9c3b-8d21-f818c535c5c5,2014-07-20T12:33:59Z,2014-07-20T12:48:59Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),109838007,Overlapping malignant neoplasm of colon (disorder)
+985924a5-69ff-9c3b-e4f8-2e735c4ddc0f,2014-08-22T18:33:59Z,2014-08-22T18:48:59Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),109838007,Overlapping malignant neoplasm of colon (disorder)
+985924a5-69ff-9c3b-6fb2-475cad67e68c,2014-09-24T17:33:59Z,2014-09-24T17:48:59Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),109838007,Overlapping malignant neoplasm of colon (disorder)
+985924a5-69ff-9c3b-72d6-d2ec22e210dc,2015-01-08T09:42:50Z,2015-01-08T20:42:50Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,emergency,50849002,Emergency room admission (procedure),1149222004,Overdose (disorder)
+985924a5-69ff-9c3b-3c7f-8c133a0856d2,2015-02-06T10:17:08Z,2015-02-06T10:49:40Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-68d2-9f15dc49ca17,2015-02-20T10:17:08Z,2015-02-20T14:12:16Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185349003,Encounter for check up (procedure),103697008,Patient referral for dental care (procedure)
+985924a5-69ff-9c3b-7c58-6bce50428e8d,2015-11-20T10:17:08Z,2015-11-20T10:47:13Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,urgentcare,702927004,Urgent care clinic (environment),,
+985924a5-69ff-9c3b-24a0-08cd2f9a302d,2015-11-27T10:17:08Z,2015-11-27T10:32:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185345009,Encounter for symptom (procedure),75498004,Acute bacterial sinusitis (disorder)
+985924a5-69ff-9c3b-c76c-697288382824,2015-12-18T10:17:08Z,2015-12-18T11:07:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185349003,Encounter for check up (procedure),,
+985924a5-69ff-9c3b-9fd3-154fa6406c34,2015-12-30T10:17:08Z,2015-12-30T10:32:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185345009,Encounter for symptom (procedure),75498004,Acute bacterial sinusitis (disorder)
+985924a5-69ff-9c3b-f469-05311564644c,2016-01-08T10:17:08Z,2016-01-08T10:52:09Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,urgentcare,702927004,Urgent care clinic (environment),,
+985924a5-69ff-9c3b-8be3-1dcaf544285e,2016-01-29T10:17:08Z,2016-01-29T11:09:48Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185349003,Encounter for check up (procedure),,
+985924a5-69ff-9c3b-dc6e-154d66346d48,2016-02-12T10:17:08Z,2016-02-12T11:04:36Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-93ae-d5137e807ead,2016-03-25T10:17:08Z,2016-03-25T11:10:59Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185349003,Encounter for check up (procedure),,
+985924a5-69ff-9c3b-0a44-428f454bbc27,2016-05-13T10:17:08Z,2016-05-13T10:58:33Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,urgentcare,702927004,Urgent care clinic (environment),,
+985924a5-69ff-9c3b-0a12-75401ffe9bfc,2016-05-27T10:17:08Z,2016-05-27T14:52:32Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185349003,Encounter for check up (procedure),103697008,Patient referral for dental care (procedure)
+985924a5-69ff-9c3b-4b54-f383340ff98e,2016-06-17T10:17:08Z,2016-06-17T10:59:22Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,urgentcare,702927004,Urgent care clinic (environment),,
+985924a5-69ff-9c3b-1fe5-e834f087eb91,2017-02-17T10:17:08Z,2017-02-17T11:05:34Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-df23-6748cf987607,2017-04-12T10:17:08Z,2017-04-12T11:40:10Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-48ca-decc3f9430a9,2017-04-30T11:29:47Z,2017-04-30T11:59:47Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-486c-57c42fa70e71,2017-11-17T10:17:08Z,2017-11-17T10:47:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-df95-1d69bda819c3,2018-02-23T10:17:08Z,2018-02-23T11:12:05Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-bd1a-ee2937eb24c7,2018-03-09T10:17:08Z,2018-03-09T11:08:17Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,urgentcare,702927004,Urgent care clinic (environment),,
+985924a5-69ff-9c3b-4145-c6fe333ff37c,2018-03-30T10:17:08Z,2018-03-30T10:32:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185345009,Encounter for symptom (procedure),43878008,Streptococcal sore throat (disorder)
+985924a5-69ff-9c3b-2c02-f527ab27bf52,2018-04-06T10:17:08Z,2018-04-06T11:16:00Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,urgentcare,702927004,Urgent care clinic (environment),,
+985924a5-69ff-9c3b-f0dd-ebe37d243242,2018-05-16T10:17:08Z,2018-05-16T10:47:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-5d34-1e3f708c834e,2018-10-12T10:17:08Z,2018-10-12T11:13:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185349003,Encounter for check up (procedure),,
+985924a5-69ff-9c3b-49d3-1ef33f1b98d5,2018-10-19T10:17:08Z,2018-10-19T10:32:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185345009,Encounter for symptom (procedure),195662009,Acute viral pharyngitis (disorder)
+985924a5-69ff-9c3b-7af3-f1105f535ce0,2018-11-02T10:17:08Z,2018-11-02T11:17:03Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185349003,Encounter for check up (procedure),,
+985924a5-69ff-9c3b-066a-c139a67bdce0,2018-11-12T10:17:08Z,2018-11-12T10:47:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-2fd6-a4077543d07f,2019-03-01T10:17:08Z,2019-03-01T11:05:11Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-4c0b-a55e54b5fd5d,2019-05-11T10:17:08Z,2019-05-11T10:47:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-df0e-51dedcd6b19b,2019-11-07T10:17:08Z,2019-11-07T10:47:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-0abb-11a818f9593f,2019-12-06T10:17:08Z,2019-12-06T11:13:16Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,urgentcare,702927004,Urgent care clinic (environment),,
+985924a5-69ff-9c3b-6160-fa61504fb843,2019-12-13T10:17:08Z,2019-12-13T10:32:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185349003,Encounter for check up (procedure),,
+985924a5-69ff-9c3b-61eb-0823238ce03b,2019-12-20T10:17:08Z,2019-12-20T10:32:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185345009,Encounter for symptom (procedure),444814009,Viral sinusitis (disorder)
+985924a5-69ff-9c3b-1e25-5fd937d11eff,2019-12-27T10:17:08Z,2019-12-27T11:01:25Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185349003,Encounter for check up (procedure),,
+985924a5-69ff-9c3b-64e6-d2de2ff78215,2020-03-06T10:17:08Z,2020-03-06T10:48:14Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,wellness,162673000,General examination of patient (procedure),,
+985924a5-69ff-9c3b-134c-c6c6a3eabeba,2020-05-05T10:17:08Z,2020-05-05T10:47:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,185347001,Encounter for problem (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-9351-f715a6a4dd77,2020-06-05T10:17:08Z,2020-06-05T10:58:47Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185349003,Encounter for check up (procedure),,
+985924a5-69ff-9c3b-bfff-39f46e15ada3,2020-08-28T10:17:08Z,2020-08-28T11:13:21Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,outpatient,185349003,Encounter for check up (procedure),,
+985924a5-69ff-9c3b-55b7-ec31e54ce407,2020-11-01T10:17:08Z,2020-11-01T11:17:08Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,emergency,185347001,Encounter for problem (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-4e24-0c8d8456a045,2020-11-01T10:17:08Z,2020-11-10T11:15:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,inpatient,305351004,Admission to intensive care unit (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-cb48-b955a64a06cc,2020-11-11T11:15:49Z,2020-11-11T11:30:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,448337001,Telemedicine consultation with patient (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-1379-04d291df1566,2020-11-13T11:15:49Z,2020-11-13T11:30:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,448337001,Telemedicine consultation with patient (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-2d6d-01f35929870d,2020-11-14T11:15:49Z,2020-11-14T11:30:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,448337001,Telemedicine consultation with patient (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-4c6d-21f3b5438d4b,2020-11-15T11:15:49Z,2020-11-15T11:30:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,virtual,448337001,Telemedicine consultation with patient (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-36aa-606f4a13e34a,2020-11-16T11:15:49Z,2020-11-16T11:30:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,448337001,Telemedicine consultation with patient (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-1d86-a52a7675cba0,2020-11-17T11:15:49Z,2020-11-17T11:30:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,448337001,Telemedicine consultation with patient (procedure),88805009,Chronic congestive heart failure (disorder)
+985924a5-69ff-9c3b-5d52-8aafee06334d,2020-11-18T11:15:49Z,2020-11-18T11:30:49Z,985924a5-69ff-9c3b-9532-f6d7adbffad3,ambulatory,448337001,Telemedicine consultation with patient (procedure),88805009,Chronic congestive heart failure (disorder)

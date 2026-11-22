@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "patientId": "patient-1",
+  "reportId": "report-1",
+  "organ": "liver",
+  "sceneId": "LIVER_NEUTRAL",
+  "parameters": {
+    "highlight": "related_organ"
+  },
+  "evidenceFindingIds": [
+    "finding-1",
+    "finding-2"
+  ],
+  "illustrative": true,
+  "labels": [
+    "ALT: 96 U/L (as reported)",
+    "AST: 71 U/L (as reported)"
+  ],
+  "warnings": [
+    "Liver enzymes are laboratory values; no structural liver change is depicted."
+  ],
+  "disclaimer": "Illustrative anatomy \u2014 not a patient-specific reconstruction.",
+  "reportDate": "2025-06-03",
+  "reportDateStatus": "reported"
+}

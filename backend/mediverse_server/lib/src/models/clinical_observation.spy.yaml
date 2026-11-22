@@ -1,0 +1,30 @@
+### A dated laboratory or vital-sign observation copied verbatim from Synthea
+### `observations.csv`. These are NOT imaging or pathology reports and must
+### never drive disease-specific 3D overlays on their own.
+class: ClinicalObservation
+table: clinical_observation
+fields:
+  patientId: int, relation(parent=patient, onDelete=Cascade)
+  ### Original observation date-time (Synthea DATE column, UTC).
+  observedAt: DateTime
+  ### Synthea CATEGORY, e.g. `laboratory`, `vital-signs`.
+  category: String?
+  codeSystem: String
+  code: String
+  description: String
+  ### Numeric value when Synthea TYPE is `numeric`.
+  valueNumeric: double?
+  ### Raw VALUE text as found in the CSV.
+  valueText: String
+  unit: String?
+  encounterId: String?
+  encounterClass: String?
+  encounterDescription: String?
+  ### Provenance, e.g. `synthea:observations.csv`.
+  source: String
+indexes:
+  clinical_observation_unique_idx:
+    fields: patientId, observedAt, code
+    unique: true
+  clinical_observation_patient_code_idx:
+    fields: patientId, code

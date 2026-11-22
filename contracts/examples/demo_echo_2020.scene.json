@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "patientId": "patient-2",
+  "reportId": "report-5",
+  "organ": "heart",
+  "sceneId": "HEART_EF_EDUCATIONAL",
+  "parameters": {
+    "reportedEfPercent": "45"
+  },
+  "evidenceFindingIds": [
+    "finding-8"
+  ],
+  "illustrative": true,
+  "labels": [
+    "Reported LVEF: 45%",
+    "Conceptual pumping animation; not actual patient motion."
+  ],
+  "warnings": [],
+  "disclaimer": "Illustrative anatomy \u2014 not a patient-specific reconstruction.",
+  "reportDate": "2020-01-20",
+  "reportDateStatus": "reported"
+}

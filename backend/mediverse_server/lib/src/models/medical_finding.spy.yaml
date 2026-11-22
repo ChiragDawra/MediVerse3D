@@ -1,0 +1,42 @@
+### One evidence-linked finding extracted from a report. Draft findings never
+### activate disease-specific overlays; only `confirmed` or `edited` do.
+class: MedicalFinding
+table: medical_finding
+fields:
+  reportId: int, relation(parent=medical_report, onDelete=Cascade)
+  ### Unique within the report, e.g. `f1`.
+  findingKey: String
+  ### `liver` | `heart` | `cancer` | `unsupported`.
+  category: String
+  organ: String?
+  ### Allowlisted finding code, e.g. `hepatic_steatosis`, `liver_span`,
+  ### `alt_level`, `lvef`, `coronary_stenosis`, `unknown`.
+  findingCode: String
+  ### reported | confirmed | suspected | indeterminate | not_specified
+  diagnosticStatus: String
+  laterality: String?
+  siteDescription: String?
+  reportedGrade: String?
+  reportedStage: String?
+  ### Measurement as written on the report.
+  measurementName: String?
+  valueNumeric: double?
+  valueText: String?
+  unit: String?
+  referenceRange: String?
+  ### Measurement method / modality as stated, e.g. `ultrasound`, `echo`.
+  method: String?
+  ### Verbatim supporting quote from the source document.
+  evidenceQuote: String
+  evidencePage: int?
+  ### Named organ part / anchor the finding refers to (allowlist in
+  ### vocabulary.dart `organParts`), e.g. `liver`, `HRT_LV`, `COR_LAD`.
+  organPart: String?
+  ### True when the quote was found verbatim in the extracted text.
+  quoteVerified: bool
+  ### draft | confirmed | edited | unverified | rejected
+  reviewStatus: String
+  ### Names of fields the user changed during review.
+  editedFields: List<String>?
+  ### Validator warnings, shown on the review screen.
+  warnings: List<String>?

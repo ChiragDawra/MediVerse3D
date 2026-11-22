@@ -1,0 +1,16 @@
+### A condition row copied verbatim from Synthea `conditions.csv`.
+class: PatientCondition
+table: patient_condition
+fields:
+  patientId: int, relation(parent=patient, onDelete=Cascade)
+  startDate: DateTime
+  stopDate: DateTime?
+  codeSystem: String
+  code: String
+  description: String
+  encounterId: String?
+  source: String
+indexes:
+  patient_condition_unique_idx:
+    fields: patientId, startDate, code
+    unique: true

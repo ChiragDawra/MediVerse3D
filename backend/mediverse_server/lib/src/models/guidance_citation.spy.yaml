@@ -1,0 +1,7 @@
+### A source citation inside an explainer answer.
+class: GuidanceCitation
+fields:
+  findingKey: String
+  findingId: int?
+  quote: String
+  page: int?

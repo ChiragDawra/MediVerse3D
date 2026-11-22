@@ -1,0 +1,6 @@
+### Private upload authorization returned by ReportEndpoint.createUploadTarget.
+class: UploadTarget
+fields:
+  uploadDescription: String
+  storagePath: String
+  maxBytes: int

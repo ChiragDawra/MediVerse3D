@@ -1,0 +1,6 @@
+### Typed error returned to the client (validation, not found, forbidden).
+exception: MediverseException
+fields:
+  ### `not_found` | `invalid_upload` | `invalid_review` | `unsupported`
+  code: String
+  message: String

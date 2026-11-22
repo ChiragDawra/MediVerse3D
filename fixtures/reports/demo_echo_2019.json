@@ -1,0 +1,43 @@
+{
+  "fixtureKey": "demo_echo_2019",
+  "assignedSyntheaPatientId": "985924a5-69ff-9c3b-9532-f6d7adbffad3",
+  "assignmentNote": "Synthetic echo report written for MediVerse 3D and explicitly assigned to this fictional Synthea patient. Not derived from the patient's Synthea LVEF observations.",
+  "title": "Transthoracic echocardiogram (synthetic demo)",
+  "reportType": "echocardiogram",
+  "reportDate": "2019-02-15",
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nExamination: Transthoracic echocardiogram.\nReport date: 2019-02-15.\nFindings: Left ventricular ejection fraction is estimated at 40% by biplane Simpson method. No pericardial effusion.\nImpression: LVEF 40%.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "echocardiogram",
+    "report_date": "2019-02-15",
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "heart",
+        "organ": "heart",
+        "finding_code": "lvef",
+        "diagnostic_status": "reported",
+        "method": "echocardiogram",
+        "measurement": {
+          "name": "LVEF",
+          "value": 40,
+          "unit": "%"
+        },
+        "evidence": {
+          "quote": "Left ventricular ejection fraction is estimated at 40% by biplane Simpson method.",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "sceneId": "HEART_EF_EDUCATIONAL",
+    "parameters": {
+      "reportedEfPercent": "40"
+    },
+    "forbiddenParameters": [
+      "vessel"
+    ],
+    "allQuotesVerified": true
+  }
+}

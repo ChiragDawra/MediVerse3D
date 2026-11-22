@@ -1,0 +1,33 @@
+{
+  "fixtureKey": "eval_poor_ocr_no_date",
+  "assignmentNote": "Evaluation-only synthetic document (PRD 21.2). Not assigned to any patient. Expected values were labeled by hand, independently of any extractor.",
+  "title": "eval_poor_ocr_no_date",
+  "reportType": "ultrasound",
+  "reportDate": null,
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nExamnation: Ultras0und abd0men.\nFind1ngs: Gr@de II fatty infltration of lver.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "ultrasound",
+    "report_date": null,
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "liver",
+        "organ": "liver",
+        "finding_code": "hepatic_steatosis",
+        "diagnostic_status": "reported",
+        "reported_grade": "II",
+        "method": "ultrasound",
+        "evidence": {
+          "quote": "Grade II fatty infiltration of liver.",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "allQuotesVerified": false,
+    "reportDateMissing": true,
+    "note": "OCR noise: the clean quote does not match the text, so it must be flagged for review."
+  }
+}

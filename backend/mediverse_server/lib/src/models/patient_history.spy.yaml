@@ -1,0 +1,8 @@
+### Patient profile plus chronological (oldest first) observation history.
+class: PatientHistory
+fields:
+  patient: Patient
+  observations: List<ClinicalObservation>
+  conditions: List<PatientCondition>
+  reports: List<MedicalReport>
+  dataNotice: String

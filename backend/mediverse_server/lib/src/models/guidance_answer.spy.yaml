@@ -1,0 +1,17 @@
+### Structured, report-grounded educational answer (PRD 16.3 template).
+class: GuidanceAnswer
+fields:
+  reportId: int
+  question: String
+  ### True when the question asked for diagnosis, treatment, dosage,
+  ### prognosis or emergency triage; then only [boundary] is meaningful.
+  refused: bool
+  boundary: String?
+  whatReportSays: List<String>
+  whatItMeans: List<String>
+  whatItDoesNotTell: List<String>
+  questionsForClinician: List<String>
+  citations: List<GuidanceCitation>
+  ### `template-v1` (deterministic) or `gemini:<model>`.
+  adapter: String
+  disclaimer: String

@@ -1,0 +1,32 @@
+{
+  "fixtureKey": "eval_unrelated_dermatology",
+  "assignmentNote": "Evaluation-only synthetic document (PRD 21.2). Not assigned to any patient. Expected values were labeled by hand, independently of any extractor.",
+  "title": "eval_unrelated_dermatology",
+  "reportType": "other",
+  "reportDate": "2024-02-20",
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nClinic: Dermatology.\nReport date: 2024-02-20.\nAssessment: Seborrheic keratosis of the left forearm. Benign appearance.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "other",
+    "report_date": "2024-02-20",
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "unsupported",
+        "finding_code": "unknown",
+        "diagnostic_status": "reported",
+        "evidence": {
+          "quote": "Seborrheic keratosis of the left forearm.",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "sceneId": "UNSUPPORTED_TEXT_ONLY",
+    "forbiddenParameters": [
+      "anchor"
+    ],
+    "allQuotesVerified": true
+  }
+}

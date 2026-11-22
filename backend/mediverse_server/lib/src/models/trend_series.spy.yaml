@@ -1,0 +1,10 @@
+### Values of one measurement (same code and unit) over time, with the
+### reference range as printed on the reports (if any).
+class: TrendSeries
+fields:
+  code: String
+  label: String
+  unit: String
+  refLow: double?
+  refHigh: double?
+  points: List<TrendPoint>

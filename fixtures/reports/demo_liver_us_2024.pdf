@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 455 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+50 790 Td
+(SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.) Tj T*
+(Examination: Ultrasound abdomen.) Tj T*
+(Report date: 2024-03-12.) Tj T*
+(Findings: The liver measures 15.2 cm in craniocaudal span. Mild diffuse increase in) Tj T*
+(hepatic echogenicity consistent with grade I fatty infiltration of liver. No focal hepatic) Tj T*
+(lesion is seen.) Tj T*
+(Impression: Grade I fatty infiltration of liver.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+817
+%%EOF

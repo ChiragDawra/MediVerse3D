@@ -1,0 +1,40 @@
+{
+  "fixtureKey": "eval_colon_stage4_no_mets",
+  "assignmentNote": "Evaluation-only synthetic document (PRD 21.2). Not assigned to any patient. Expected values were labeled by hand, independently of any extractor.",
+  "title": "eval_colon_stage4_no_mets",
+  "reportType": "pathology",
+  "reportDate": "2024-09-10",
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nSpecimen: Sigmoid colon resection.\nReport date: 2024-09-10.\nDiagnosis: Adenocarcinoma of the sigmoid colon, Stage IV.\nThis report does not name any metastatic site.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "pathology",
+    "report_date": "2024-09-10",
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "cancer",
+        "organ": "colon",
+        "finding_code": "cancer_primary_site",
+        "diagnostic_status": "confirmed",
+        "site_description": "sigmoid colon",
+        "reported_stage": "IV",
+        "method": "pathology",
+        "evidence": {
+          "quote": "Adenocarcinoma of the sigmoid colon, Stage IV.",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "sceneId": "CANCER_PRIMARY_SITE_MARKER",
+    "parameters": {
+      "anchor": "colon_abdomen",
+      "reportedStage": "IV"
+    },
+    "forbiddenParameters": [
+      "secondaryAnchors"
+    ],
+    "allQuotesVerified": true
+  }
+}

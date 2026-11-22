@@ -1,0 +1,85 @@
+{
+  "fixtureKey": "demo_r00016",
+  "assignedSyntheaPatientId": "GEN-0002",
+  "assignmentNote": "Generated synthetic demo report held back for live 'Add report' in the demo.",
+  "title": "Liver function panel + lipids (synthetic demo)",
+  "reportType": "lab_panel",
+  "reportDate": "2026-05-18",
+  "text": "SYNTHETIC REPORT - fictional patient, generated for the MediVerse 3D demo. Not a real medical record.\nTest: Liver function panel and lipid profile.\nReport date: 2026-05-18.\nALT 27 U/L (reference 7-56 U/L).\nAST 24 U/L (reference 10-40 U/L).\nLDL cholesterol 96 mg/dL (reference 0-99 mg/dL).",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "lab_panel",
+    "report_date": "2026-05-18",
+    "findings": [
+      {
+        "category": "liver",
+        "organ": "liver",
+        "part": "liver",
+        "finding_code": "alt_level",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": null,
+        "reported_grade": null,
+        "reported_stage": null,
+        "method": "lab_panel",
+        "evidence": {
+          "quote": "ALT 27 U/L (reference 7-56 U/L).",
+          "page": 1
+        },
+        "measurement": {
+          "name": "ALT",
+          "value": 27,
+          "unit": "U/L",
+          "reference_range": "7-56 U/L"
+        },
+        "finding_id": "f1"
+      },
+      {
+        "category": "liver",
+        "organ": "liver",
+        "part": "liver",
+        "finding_code": "ast_level",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": null,
+        "reported_grade": null,
+        "reported_stage": null,
+        "method": "lab_panel",
+        "evidence": {
+          "quote": "AST 24 U/L (reference 10-40 U/L).",
+          "page": 1
+        },
+        "measurement": {
+          "name": "AST",
+          "value": 24,
+          "unit": "U/L",
+          "reference_range": "10-40 U/L"
+        },
+        "finding_id": "f2"
+      },
+      {
+        "category": "heart",
+        "organ": "heart",
+        "part": "heart",
+        "finding_code": "ldl_level",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": null,
+        "reported_grade": null,
+        "reported_stage": null,
+        "method": "lab_panel",
+        "evidence": {
+          "quote": "LDL cholesterol 96 mg/dL (reference 0-99 mg/dL).",
+          "page": 1
+        },
+        "measurement": {
+          "name": "LDL cholesterol",
+          "value": 96,
+          "unit": "mg/dL",
+          "reference_range": "0-99 mg/dL"
+        },
+        "finding_id": "f3"
+      }
+    ]
+  }
+}

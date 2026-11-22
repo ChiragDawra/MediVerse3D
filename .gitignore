@@ -1,0 +1,21 @@
+# Upstream clone with its own git history (pkapil-star/3DBlend). Not vendored.
+viewer/3DBlend/
+
+# Full Synthea CSVs (large); the small subset/ is the seed input.
+datasets/synthea/raw/
+
+# Secrets
+.env
+**/config/passwords.yaml
+**/config/firebase_service_account_key.json
+
+# OS / editors
+.DS_Store
+.idea/
+
+# Full Synthea CSV dump (large; the small subset in datasets/synthea/subset is tracked)
+synthea_sample_data_csv_latest/
+
+# Blender auto-backups and local agent settings
+*.blend1
+.claude/settings.local.json

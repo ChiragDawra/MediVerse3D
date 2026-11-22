@@ -1,0 +1,33 @@
+{
+  "fixtureKey": "demo_r00022",
+  "assignedSyntheaPatientId": "GEN-0003",
+  "assignmentNote": "Generated synthetic demo report held back for live 'Add report' in the demo.",
+  "title": "Breast pathology (synthetic demo)",
+  "reportType": "pathology",
+  "reportDate": "2025-02-17",
+  "text": "SYNTHETIC REPORT - fictional patient, generated for the MediVerse 3D demo. Not a real medical record.\nSpecimen: Left breast core biopsy.\nReport date: 2025-02-17.\nDiagnosis: Invasive ductal carcinoma of the left breast, upper outer quadrant, histologic grade 2, pathologic Stage IIA.\nNo metastatic sites are described in this report.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "pathology",
+    "report_date": "2025-02-17",
+    "findings": [
+      {
+        "category": "cancer",
+        "organ": "breast",
+        "part": "left_breast",
+        "finding_code": "cancer_primary_site",
+        "diagnostic_status": "confirmed",
+        "laterality": "left",
+        "site_description": "upper outer quadrant",
+        "reported_grade": "2",
+        "reported_stage": "IIA",
+        "method": "pathology",
+        "evidence": {
+          "quote": "Invasive ductal carcinoma of the left breast, upper outer quadrant, histologic grade 2, pathologic Stage IIA.",
+          "page": 1
+        },
+        "finding_id": "f1"
+      }
+    ]
+  }
+}

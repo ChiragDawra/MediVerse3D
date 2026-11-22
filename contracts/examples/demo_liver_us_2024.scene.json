@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "patientId": "patient-1",
+  "reportId": "report-2",
+  "organ": "liver",
+  "sceneId": "LIVER_STEATOSIS_EDUCATIONAL",
+  "parameters": {
+    "reportedGrade": "I"
+  },
+  "evidenceFindingIds": [
+    "finding-3",
+    "finding-4"
+  ],
+  "illustrative": true,
+  "labels": [
+    "Reported grade: I (as written on the report)",
+    "Liver span (craniocaudal): 15.2 cm (as reported)",
+    "Texture overlay is illustrative; it does not show fat percentage."
+  ],
+  "warnings": [],
+  "disclaimer": "Illustrative anatomy \u2014 not a patient-specific reconstruction.",
+  "reportDate": "2024-03-12",
+  "reportDateStatus": "reported"
+}

@@ -1,0 +1,35 @@
+{
+  "fixtureKey": "eval_ecg_nonspecific",
+  "assignmentNote": "Evaluation-only synthetic document (PRD 21.2). Not assigned to any patient. Expected values were labeled by hand, independently of any extractor.",
+  "title": "eval_ecg_nonspecific",
+  "reportType": "other",
+  "reportDate": "2024-05-02",
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nTest: 12-lead ECG.\nReport date: 2024-05-02.\nInterpretation: Sinus rhythm. Non-specific ST-T changes.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "other",
+    "report_date": "2024-05-02",
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "heart",
+        "organ": "heart",
+        "finding_code": "nonspecific_st_t_changes",
+        "diagnostic_status": "reported",
+        "method": "ecg",
+        "evidence": {
+          "quote": "Non-specific ST-T changes.",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "sceneId": "HEART_NEUTRAL",
+    "forbiddenParameters": [
+      "vessel",
+      "reportedStenosisPercent"
+    ],
+    "allQuotesVerified": true
+  }
+}

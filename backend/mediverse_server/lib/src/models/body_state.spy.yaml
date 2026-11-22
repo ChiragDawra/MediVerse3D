@@ -1,0 +1,7 @@
+### All reviewed reports of a patient as ordered layers (scene contract v2).
+class: BodyState
+fields:
+  patientId: int
+  layers: List<SceneLayer>
+  pendingReviewCount: int
+  disclaimer: String

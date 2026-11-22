@@ -1,0 +1,56 @@
+{
+  "fixtureKey": "demo_r00008",
+  "assignedSyntheaPatientId": "GEN-0001",
+  "assignmentNote": "Generated synthetic demo report held back for live 'Add report' in the demo.",
+  "title": "Abdominal ultrasound (synthetic demo)",
+  "reportType": "ultrasound",
+  "reportDate": "2026-06-09",
+  "text": "SYNTHETIC REPORT - fictional patient, generated for the MediVerse 3D demo. Not a real medical record.\nExamination: Ultrasound abdomen.\nReport date: 2026-06-09.\nFindings: The liver measures 16.4 cm in craniocaudal span.\nMarked increase in hepatic echogenicity with poor visualization of the diaphragm.\nImpression: Grade III fatty infiltration of liver.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "ultrasound",
+    "report_date": "2026-06-09",
+    "findings": [
+      {
+        "category": "liver",
+        "organ": "liver",
+        "part": "liver",
+        "finding_code": "liver_span",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": null,
+        "reported_grade": null,
+        "reported_stage": null,
+        "method": "ultrasound",
+        "evidence": {
+          "quote": "The liver measures 16.4 cm in craniocaudal span.",
+          "page": 1
+        },
+        "measurement": {
+          "name": "Liver span (craniocaudal)",
+          "value": 16.4,
+          "unit": "cm",
+          "reference_range": null
+        },
+        "finding_id": "f1"
+      },
+      {
+        "category": "liver",
+        "organ": "liver",
+        "part": "liver",
+        "finding_code": "hepatic_steatosis",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": "liver",
+        "reported_grade": "III",
+        "reported_stage": null,
+        "method": "ultrasound",
+        "evidence": {
+          "quote": "Impression: Grade III fatty infiltration of liver.",
+          "page": 1
+        },
+        "finding_id": "f2"
+      }
+    ]
+  }
+}

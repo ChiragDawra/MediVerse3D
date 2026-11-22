@@ -1,0 +1,1 @@
+Read `PROJECT_CONTEXT.md` first (project summary, layout, run commands, rules, status). Current work plan: `docs/IMPLEMENTATION_PLAN.md`. Do not scan the whole repo; open only files those two point to.

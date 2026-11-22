@@ -1,0 +1,6 @@
+### One reported value on a report date.
+class: TrendPoint
+fields:
+  date: DateTime
+  value: double
+  reportId: int

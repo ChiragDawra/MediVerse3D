@@ -1,0 +1,10 @@
+### A user review decision for one draft finding.
+class: FindingReview
+fields:
+  findingId: int
+  ### `confirm` | `unverified` | `reject` | `edit`
+  action: String
+  ### Optional corrected values (only used with `edit`).
+  reportedGrade: String?
+  valueNumeric: double?
+  unit: String?

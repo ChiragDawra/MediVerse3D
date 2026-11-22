@@ -1,0 +1,59 @@
+{
+  "fixtureKey": "demo_liver_labs_2025",
+  "assignedSyntheaPatientId": "e3615b56-2b1a-5851-15df-f62117e0d5cd",
+  "assignmentNote": "Synthetic lab-only demo report. Demonstrates that elevated liver enzymes alone never produce a fatty-liver grade or a damage overlay. Values are fixture text, not Synthea observations.",
+  "title": "Liver function panel (synthetic demo)",
+  "reportType": "lab_panel",
+  "reportDate": "2025-06-03",
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nTest: Liver function panel.\nReport date: 2025-06-03.\nResults: ALT 96 U/L (reference 7-56 U/L). AST 71 U/L (reference 10-40 U/L).\nComment: No imaging performed with this panel.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "lab_panel",
+    "report_date": "2025-06-03",
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "liver",
+        "organ": "liver",
+        "finding_code": "alt_level",
+        "diagnostic_status": "reported",
+        "method": "lab_panel",
+        "measurement": {
+          "name": "ALT",
+          "value": 96,
+          "unit": "U/L",
+          "reference_range": "7-56 U/L"
+        },
+        "evidence": {
+          "quote": "ALT 96 U/L (reference 7-56 U/L).",
+          "page": 1
+        }
+      },
+      {
+        "finding_id": "f2",
+        "category": "liver",
+        "organ": "liver",
+        "finding_code": "ast_level",
+        "diagnostic_status": "reported",
+        "method": "lab_panel",
+        "measurement": {
+          "name": "AST",
+          "value": 71,
+          "unit": "U/L",
+          "reference_range": "10-40 U/L"
+        },
+        "evidence": {
+          "quote": "AST 71 U/L (reference 10-40 U/L).",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "sceneId": "LIVER_NEUTRAL",
+    "forbiddenParameters": [
+      "reportedGrade"
+    ],
+    "allQuotesVerified": true
+  }
+}

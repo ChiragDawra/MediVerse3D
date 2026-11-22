@@ -1,0 +1,7 @@
+### Two dated report states plus compatible-only comparison rows.
+class: ReportComparison
+fields:
+  older: ReportDetail
+  newer: ReportDetail
+  items: List<ComparisonItem>
+  notice: String

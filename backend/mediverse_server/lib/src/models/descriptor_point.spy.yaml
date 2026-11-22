@@ -1,0 +1,7 @@
+### A reported descriptor (e.g. "Grade II fatty infiltration") on a date.
+class: DescriptorPoint
+fields:
+  date: DateTime
+  label: String
+  findingCode: String
+  reportId: int

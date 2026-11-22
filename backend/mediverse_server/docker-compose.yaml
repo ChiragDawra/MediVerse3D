@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: mediverse
+      POSTGRES_PASSWORD: "NnZAe5EEFtRk2xmG0L5Tp9pTd6c6p7AM"
+    volumes:
+      - mediverse_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: mediverse_test
+      POSTGRES_PASSWORD: "ssnsuRZkgRHILaL5uJQE8L5DwOOeE3IE"
+    volumes:
+      - mediverse_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  mediverse_data:
+  mediverse_test_data:

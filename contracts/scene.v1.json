@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediverse3d.local/contracts/scene.v1.json",
+  "title": "MediVerse 3D scene contract v1",
+  "description": "Declarative, allowlisted scene sent from the Serverpod backend (SceneMapper) to the 3D viewer. Produced only from user-reviewed, evidence-linked findings. Every scene is an educational illustration, never a patient-specific reconstruction. Source of truth for the allowlists: backend/mediverse_server/lib/src/domain/vocabulary.dart.",
+  "type": "object",
+  "required": ["version", "patientId", "reportId", "sceneId", "parameters", "evidenceFindingIds", "illustrative"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": "1.0" },
+    "patientId": { "type": "string", "pattern": "^patient-[0-9]+$" },
+    "reportId": { "type": "string", "pattern": "^report-[0-9]+$" },
+    "organ": {
+      "type": ["string", "null"],
+      "description": "Target organ/anchor. null = full body.",
+      "enum": [null, "liver", "heart", "left_breast", "right_breast", "left_lung", "right_lung", "colon_abdomen", "brain_head", "prostate_pelvis"]
+    },
+    "sceneId": {
+      "type": "string",
+      "enum": [
+        "BODY_OVERVIEW",
+        "LIVER_NEUTRAL",
+        "LIVER_STEATOSIS_EDUCATIONAL",
+        "LIVER_NODULAR_EDUCATIONAL",
+        "HEART_NEUTRAL",
+        "HEART_EF_EDUCATIONAL",
+        "HEART_LAD_STENOSIS_EDUCATIONAL",
+        "CANCER_PRIMARY_SITE_MARKER",
+        "CANCER_REPORTED_SECONDARY_SITE_MARKER",
+        "UNSUPPORTED_TEXT_ONLY"
+      ],
+      "description": "Unknown values must be rendered as UNSUPPORTED_TEXT_ONLY by the viewer."
+    },
+    "parameters": {
+      "type": "object",
+      "description": "String-valued, scene-specific parameters. The viewer must ignore unknown keys.",
+      "additionalProperties": { "type": "string" },
+      "properties": {
+        "reportedGrade": { "type": "string", "description": "LIVER_STEATOSIS_EDUCATIONAL: I | II | III as written. Label only; never a fat percentage." },
+        "highlight": { "const": "related_organ", "description": "LIVER_NEUTRAL: highlight organ without any structural change." },
+        "reportedEfPercent": { "type": "string", "description": "HEART_EF_EDUCATIONAL: reported LVEF, e.g. \"40\". Animation is conceptual." },
+        "vessel": { "const": "LAD", "description": "HEART_LAD_STENOSIS_EDUCATIONAL: only when the named mesh exists." },
+        "reportedStenosisPercent": { "type": "string" },
+        "anchor": { "type": "string", "description": "CANCER_PRIMARY_SITE_MARKER: approved broad region; never exact coordinates." },
+        "secondaryAnchors": { "type": "string", "description": "Comma-separated anchors explicitly named as metastatic in the report." },
+        "reportedStage": { "type": "string", "description": "Text badge only; never drives geometry or extent." }
+      }
+    },
+    "evidenceFindingIds": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^finding-[0-9A-Za-z_]+$" },
+      "description": "Findings whose quotes justify the scene. Emit HOTSPOT_SELECTED with one of these IDs."
+    },
+    "illustrative": { "const": true },
+    "labels": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "disclaimer": { "type": "string" },
+    "reportDate": { "type": ["string", "null"], "format": "date", "description": "Clinical date written on the report (not a lab observation date)." },
+    "reportDateStatus": { "enum": ["reported", "missing"] }
+  }
+}

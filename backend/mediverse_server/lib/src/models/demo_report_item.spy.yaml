@@ -1,0 +1,8 @@
+### A pre-generated synthetic report that can be added live in the demo.
+class: DemoReportItem
+fields:
+  fixtureKey: String
+  title: String
+  reportType: String
+  reportDate: DateTime?
+  added: bool

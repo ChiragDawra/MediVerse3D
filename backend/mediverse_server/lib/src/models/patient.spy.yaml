@@ -1,0 +1,27 @@
+### A fictional patient. In the demo every patient comes from the Synthea
+### synthetic CSV sample (or a clearly labeled temporary fixture).
+class: Patient
+table: patient
+fields:
+  ### Owner of this record. Every query is scoped to the caller's owner ID.
+  ownerId: String
+  ### Original Synthea `patients.csv` Id, when imported from Synthea.
+  syntheaId: String?
+  ### Display name exactly as in Synthea (Synthea appends digits to names).
+  displayName: String
+  birthDate: DateTime?
+  deathDate: DateTime?
+  gender: String?
+  city: String?
+  state: String?
+  ### `synthea_csv` or `temporary_fixture`.
+  dataSource: String
+  ### Always true in this prototype: no real patient data is stored.
+  isSynthetic: bool
+  importedAt: DateTime
+indexes:
+  patient_synthea_id_idx:
+    fields: syntheaId
+    unique: true
+  patient_owner_idx:
+    fields: ownerId

@@ -1,0 +1,33 @@
+{
+  "fixtureKey": "demo_r00021",
+  "assignedSyntheaPatientId": "GEN-0003",
+  "assignmentNote": "Generated synthetic demo report held back for live 'Add report' in the demo.",
+  "title": "CT chest (follow-up) (synthetic demo)",
+  "reportType": "ct",
+  "reportDate": "2024-09-23",
+  "text": "SYNTHETIC REPORT - fictional patient, generated for the MediVerse 3D demo. Not a real medical record.\nExamination: CT chest.\nReport date: 2024-09-23.\nFindings: The previously noted right upper lobe nodule has resolved.\nImpression: No suspicious pulmonary nodule.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "ct",
+    "report_date": "2024-09-23",
+    "findings": [
+      {
+        "category": "unsupported",
+        "organ": null,
+        "part": null,
+        "finding_code": "unknown",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": null,
+        "reported_grade": null,
+        "reported_stage": null,
+        "method": "ct",
+        "evidence": {
+          "quote": "The previously noted right upper lobe nodule has resolved.",
+          "page": 1
+        },
+        "finding_id": "f1"
+      }
+    ]
+  }
+}

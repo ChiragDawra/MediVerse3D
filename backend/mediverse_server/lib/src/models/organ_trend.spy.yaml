@@ -1,0 +1,9 @@
+### Measurements and descriptors over time for one organ (`liver` | `heart` |
+### `body`). No health score: values are shown as reported.
+class: OrganTrend
+fields:
+  organ: String
+  reportCount: int
+  lastReportDate: DateTime?
+  series: List<TrendSeries>
+  descriptors: List<DescriptorPoint>

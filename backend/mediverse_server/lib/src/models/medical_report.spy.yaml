@@ -1,0 +1,43 @@
+### A medical report document (synthetic fixture or user upload).
+### `reportDate` is the clinical date written on the report and is kept
+### separate from `uploadedAt` and from Synthea observation dates.
+class: MedicalReport
+table: medical_report
+fields:
+  patientId: int, relation(parent=patient, onDelete=Cascade)
+  ownerId: String
+  ### Stable key for synthetic fixtures (idempotent seeding), else null.
+  fixtureKey: String?
+  title: String
+  ### e.g. `ultrasound`, `echocardiogram`, `lab_panel`, `unknown`.
+  reportType: String
+  ### Date written on the report; null when not stated.
+  reportDate: DateTime?
+  ### `reported` | `missing` (then UI sorts by upload date, labeled as such).
+  reportDateStatus: String
+  uploadedAt: DateTime
+  ### Private storage key (never a public URL).
+  storagePath: String?
+  mimeType: String?
+  fileSizeBytes: int?
+  sha256: String?
+  ### selected | uploading | uploaded | analyzing | needs_review | confirmed
+  ### | scene_ready | unsupported_text_only | failed
+  processingStatus: String
+  ### `synthetic_fixture` | `upload`.
+  source: String
+  ### Extraction adapter that produced the draft, e.g. `mock-v1`, `gemini`.
+  extractionAdapter: String?
+  extractionVersion: String?
+  ### Plain-text body when available (fixtures / extracted text).
+  sourceText: String?
+  isSynthetic: bool
+  ### Version of the AI-processing notice the user accepted before upload
+  ### (`synthetic-fixture` for bundled demo reports).
+  consentVersion: String?
+indexes:
+  medical_report_owner_date_idx:
+    fields: ownerId, reportDate
+  medical_report_fixture_idx:
+    fields: patientId, fixtureKey
+    unique: true

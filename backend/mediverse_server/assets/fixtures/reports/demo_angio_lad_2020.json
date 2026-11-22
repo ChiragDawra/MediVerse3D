@@ -1,0 +1,42 @@
+{
+  "fixtureKey": "demo_angio_lad_2020",
+  "assignedSyntheaPatientId": "985924a5-69ff-9c3b-9532-f6d7adbffad3",
+  "assignmentNote": "Synthetic demo report written for MediVerse 3D and explicitly assigned to this fictional Synthea patient. Not derived from Synthea data.",
+  "title": "Coronary angiography (synthetic demo)",
+  "reportType": "angiography",
+  "reportDate": "2020-03-02",
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nProcedure: Coronary angiography.\nReport date: 2020-03-02.\nFindings: 70% stenosis of the proximal left anterior descending (LAD) artery. Other coronary arteries without significant narrowing.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "angiography",
+    "report_date": "2020-03-02",
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "heart",
+        "organ": "heart",
+        "finding_code": "coronary_stenosis",
+        "diagnostic_status": "reported",
+        "site_description": "proximal LAD",
+        "method": "angiography",
+        "measurement": {
+          "name": "LAD stenosis",
+          "value": 70,
+          "unit": "%"
+        },
+        "evidence": {
+          "quote": "70% stenosis of the proximal left anterior descending (LAD) artery.",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "sceneId": "HEART_LAD_STENOSIS_EDUCATIONAL",
+    "parameters": {
+      "vessel": "LAD",
+      "reportedStenosisPercent": "70"
+    },
+    "allQuotesVerified": true
+  }
+}

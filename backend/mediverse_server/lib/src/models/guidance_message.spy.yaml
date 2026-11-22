@@ -1,0 +1,15 @@
+### One question/answer turn of the grounded explainer (PRD F4, 13.1).
+class: GuidanceMessage
+table: guidance_message
+fields:
+  ownerId: String
+  reportId: int, relation(parent=medical_report, onDelete=Cascade)
+  ### `user` | `assistant`
+  role: String
+  text: String
+  ### Finding keys the answer cites (assistant turns).
+  findingKeys: List<String>
+  createdAt: DateTime
+indexes:
+  guidance_message_owner_report_idx:
+    fields: ownerId, reportId

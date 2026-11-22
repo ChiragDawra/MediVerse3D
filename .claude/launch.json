@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mediverse-web",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8182", "--bind", "localhost", "--directory", "/Users/chiragdawra/Desktop/MediVerse3D/backend/mediverse_flutter/build/web"],
+      "port": 8182
+    }
+  ]
+}

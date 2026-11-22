@@ -1,0 +1,19 @@
+### Scene contract v1 sent to the 3D viewer. Mirrors contracts/scene.v1.json.
+### Produced only by the server-side deterministic SceneMapper.
+class: SceneContract
+fields:
+  version: String
+  patientId: String
+  reportId: String
+  organ: String?
+  ### One of the allowlisted scene IDs (see SceneIds on the server).
+  sceneId: String
+  parameters: Map<String, String>
+  evidenceFindingIds: List<String>
+  illustrative: bool
+  labels: List<String>
+  warnings: List<String>
+  disclaimer: String
+  ### Clinical date written on the report (not an observation date).
+  reportDate: DateTime?
+  reportDateStatus: String

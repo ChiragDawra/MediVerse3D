@@ -1,0 +1,47 @@
+{
+  "fixtureKey": "eval_conflicting_grades",
+  "assignmentNote": "Evaluation-only synthetic document (PRD 21.2). Not assigned to any patient. Expected values were labeled by hand, independently of any extractor.",
+  "title": "eval_conflicting_grades",
+  "reportType": "ultrasound",
+  "reportDate": "2024-11-03",
+  "text": "SYNTHETIC DEMO REPORT - fictional patient, not a real medical record.\nExamination: Ultrasound abdomen.\nReport date: 2024-11-03.\nFindings: Grade I fatty infiltration of liver.\nImpression: Grade III fatty infiltration of liver.",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "ultrasound",
+    "report_date": "2024-11-03",
+    "findings": [
+      {
+        "finding_id": "f1",
+        "category": "liver",
+        "organ": "liver",
+        "finding_code": "hepatic_steatosis",
+        "diagnostic_status": "reported",
+        "reported_grade": "I",
+        "method": "ultrasound",
+        "evidence": {
+          "quote": "Findings: Grade I fatty infiltration of liver.",
+          "page": 1
+        }
+      },
+      {
+        "finding_id": "f2",
+        "category": "liver",
+        "organ": "liver",
+        "finding_code": "hepatic_steatosis",
+        "diagnostic_status": "reported",
+        "reported_grade": "III",
+        "method": "ultrasound",
+        "evidence": {
+          "quote": "Impression: Grade III fatty infiltration of liver.",
+          "page": 1
+        }
+      }
+    ]
+  },
+  "expected": {
+    "warningsContain": [
+      "Conflicting values"
+    ],
+    "allQuotesVerified": true
+  }
+}

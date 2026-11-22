@@ -1,0 +1,6 @@
+### A report with its findings and (when confirmed) its scene contract.
+class: ReportDetail
+fields:
+  report: MedicalReport
+  findings: List<MedicalFinding>
+  scene: SceneContract?

@@ -1,0 +1,9 @@
+# Serverpod Cloud deploy package rules (same syntax as .gitignore).
+# Files ignored by .gitignore are excluded by default; `!` opts them back in.
+
+# The Flutter web build is git-ignored but must ship with the server
+# (built by the `flutter_build` pre-deploy hook into web/app).
+!web/app/
+
+# Not needed at runtime.
+/tool/

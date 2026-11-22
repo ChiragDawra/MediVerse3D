@@ -1,0 +1,108 @@
+{
+  "fixtureKey": "demo_r00007",
+  "assignedSyntheaPatientId": "GEN-0001",
+  "assignmentNote": "Generated synthetic demo report held back for live 'Add report' in the demo.",
+  "title": "Liver function panel (synthetic demo)",
+  "reportType": "lab_panel",
+  "reportDate": "2026-01-20",
+  "text": "SYNTHETIC REPORT - fictional patient, generated for the MediVerse 3D demo. Not a real medical record.\nTest: Liver function panel.\nReport date: 2026-01-20.\nALT 79 U/L (reference 7-56 U/L).\nAST 57 U/L (reference 10-40 U/L).\nALP 108 U/L (reference 44-147 U/L).\nTotal bilirubin 0.9 mg/dL (reference 0.1-1.2 mg/dL).",
+  "extraction": {
+    "schema_version": "1.0",
+    "report_type": "lab_panel",
+    "report_date": "2026-01-20",
+    "findings": [
+      {
+        "category": "liver",
+        "organ": "liver",
+        "part": "liver",
+        "finding_code": "alt_level",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": null,
+        "reported_grade": null,
+        "reported_stage": null,
+        "method": "lab_panel",
+        "evidence": {
+          "quote": "ALT 79 U/L (reference 7-56 U/L).",
+          "page": 1
+        },
+        "measurement": {
+          "name": "ALT",
+          "value": 79,
+          "unit": "U/L",
+          "reference_range": "7-56 U/L"
+        },
+        "finding_id": "f1"
+      },
+      {
+        "category": "liver",
+        "organ": "liver",
+        "part": "liver",
+        "finding_code": "ast_level",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": null,
+        "reported_grade": null,
+        "reported_stage": null,
+        "method": "lab_panel",
+        "evidence": {
+          "quote": "AST 57 U/L (reference 10-40 U/L).",
+          "page": 1
+        },
+        "measurement": {
+          "name": "AST",
+          "value": 57,
+          "unit": "U/L",
+          "reference_range": "10-40 U/L"
+        },
+        "finding_id": "f2"
+      },
+      {
+        "category": "liver",
+        "organ": "liver",
+        "part": "liver",
+        "finding_code": "alp_level",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": null,
+        "reported_grade": null,
+        "reported_stage": null,
+        "method": "lab_panel",
+        "evidence": {
+          "quote": "ALP 108 U/L (reference 44-147 U/L).",
+          "page": 1
+        },
+        "measurement": {
+          "name": "ALP",
+          "value": 108,
+          "unit": "U/L",
+          "reference_range": "44-147 U/L"
+        },
+        "finding_id": "f3"
+      },
+      {
+        "category": "liver",
+        "organ": "liver",
+        "part": "liver",
+        "finding_code": "bilirubin_total",
+        "diagnostic_status": "reported",
+        "laterality": null,
+        "site_description": null,
+        "reported_grade": null,
+        "reported_stage": null,
+        "method": "lab_panel",
+        "evidence": {
+          "quote": "Total bilirubin 0.9 mg/dL (reference 0.1-1.2 mg/dL).",
+          "page": 1
+        },
+        "measurement": {
+          "name": "Total bilirubin",
+          "value": 0.9,
+          "unit": "mg/dL",
+          "reference_range": "0.1-1.2 mg/dL"
+        },
+        "finding_id": "f4"
+      }
+    ]
+  }
+}

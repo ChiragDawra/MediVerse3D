@@ -1,0 +1,14 @@
+### One finding drawn on the anatomy.
+### kind: `surface` (dots on a named part) | `anchor` (broad body marker)
+### | `info` (not drawn; shown in panels only, e.g. lab values).
+class: SceneMarker
+fields:
+  findingId: int
+  findingKey: String
+  findingCode: String
+  label: String
+  organPart: String?
+  anchor: String?
+  kind: String
+  diagnosticStatus: String
+  quote: String

@@ -1,0 +1,16 @@
+### One row of a two-report comparison. Status wording is neutral:
+### increased | decreased | unchanged_as_written | different_reported_descriptions
+### | not_comparable | only_in_older | only_in_newer
+class: ComparisonItem
+fields:
+  findingCode: String
+  label: String
+  olderValue: String?
+  newerValue: String?
+  unit: String?
+  status: String
+  note: String
+  olderQuote: String?
+  newerQuote: String?
+  olderMethod: String?
+  newerMethod: String?

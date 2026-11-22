@@ -1,0 +1,20 @@
+### Persisted scene state for one report, following contracts/scene.v1.json.
+class: VisualizationState
+table: visualization_state
+fields:
+  reportId: int, relation(parent=medical_report, onDelete=Cascade)
+  patientId: int
+  sceneId: String
+  schemaVersion: String
+  organ: String?
+  ### JSON object of string parameters (see scene contract).
+  parametersJson: String
+  evidenceFindingIds: List<String>
+  labels: List<String>
+  warnings: List<String>
+  illustrative: bool
+  createdAt: DateTime
+indexes:
+  visualization_state_report_idx:
+    fields: reportId
+    unique: true

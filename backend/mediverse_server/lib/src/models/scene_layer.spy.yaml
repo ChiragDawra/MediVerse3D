@@ -1,0 +1,17 @@
+### One reviewed report rendered as a layer. role: `current` (latest) | `past`.
+### ageIndex: 0 for current, 1 for the previous report, and so on.
+class: SceneLayer
+fields:
+  reportId: int
+  reportDate: DateTime?
+  reportDateStatus: String
+  reportType: String
+  title: String
+  role: String
+  ageIndex: int
+  sceneId: String
+  organ: String?
+  parameters: Map<String, String>
+  labels: List<String>
+  warnings: List<String>
+  markers: List<SceneMarker>
