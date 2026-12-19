@@ -93,6 +93,8 @@ Tests:
 cd backend/mediverse_server && dart test
 ```
 
+The integration tests start an embedded Postgres, which needs a `database` password for the `test` run mode. `config/passwords.yaml` is gitignored, so either keep a local one with a `test: database:` entry or set `SERVERPOD_PASSWORD_database` (any value works for the embedded database). Without it Serverpod exits before the tests start and prints nothing.
+
 ```bash
 cd backend/mediverse_flutter && flutter test
 ```

@@ -23,6 +23,11 @@ jobs:
         run: dart analyze --fatal-warnings
       - name: Server tests (unit + integration, embedded Postgres)
         working-directory: backend/mediverse_server
+        # config/passwords.yaml is gitignored, so the embedded test database
+        # gets a throwaway password here. Without it Serverpod exits before
+        # the integration tests start, and prints nothing.
+        env:
+          SERVERPOD_PASSWORD_database: ci-embedded-test-only
         run: dart test
       - name: Analyze app
         working-directory: backend/mediverse_flutter
