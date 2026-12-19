@@ -4,6 +4,25 @@ import 'package:mediverse_client/mediverse_client.dart';
 
 import 'state.dart';
 import 'theme.dart';
+import 'voice.dart';
+
+/// Plain text for reading an answer aloud: boundary note first, then each
+/// section with its heading. Citation chips are not read.
+String answerToSpeech(GuidanceAnswer a) {
+  final parts = <String>[];
+  if (a.refused && (a.boundary ?? '').isNotEmpty) parts.add(a.boundary!);
+  void section(String title, List<String> lines) {
+    if (lines.isEmpty) return;
+    parts.add('$title.');
+    parts.addAll(lines.map((l) => RegExp(r'[.!?]$').hasMatch(l) ? l : '$l.'));
+  }
+
+  section('What the report says', a.whatReportSays);
+  section('What the words mean', a.whatItMeans);
+  section('What it does not tell us', a.whatItDoesNotTell);
+  section('Questions for your clinician', a.questionsForClinician);
+  return parts.join(' ');
+}
 
 /// Assistant: chat grounded in one reviewed report, with citations.
 class AssistantTab extends ConsumerStatefulWidget {
@@ -27,6 +46,51 @@ class _AssistantTabState extends ConsumerState<AssistantTab> {
   int? _patientId;
   bool _picked = false; // user chose a report; otherwise follow the newest one
   bool _busy = false;
+  final _voice = Voice();
+  bool _listening = false;
+  int? _speakingIndex;
+
+  void _toggleListening() {
+    if (_listening) {
+      _voice.stopListening();
+      return;
+    }
+    setState(() => _listening = true);
+    _voice.listen(
+      onText: (text) {
+        if (!mounted) return;
+        _input.text = text;
+        _ask(text);
+      },
+      onEnd: () {
+        if (mounted) setState(() => _listening = false);
+      },
+      onError: (message) {
+        if (!mounted) return;
+        setState(() => _listening = false);
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(SnackBar(content: Text(message)));
+      },
+    );
+  }
+
+  void _toggleSpeaking(int index, GuidanceAnswer a) {
+    if (_speakingIndex == index) {
+      _voice.stopSpeaking();
+      setState(() => _speakingIndex = null);
+      return;
+    }
+    setState(() => _speakingIndex = index);
+    _voice.speak(
+      answerToSpeech(a),
+      onEnd: () {
+        if (mounted && _speakingIndex == index) {
+          setState(() => _speakingIndex = null);
+        }
+      },
+    );
+  }
 
   Future<void> _ask(String q) async {
     final reportId = _reportId, patientId = _patientId;
@@ -63,6 +127,8 @@ class _AssistantTabState extends ConsumerState<AssistantTab> {
 
   @override
   void dispose() {
+    _voice.stopListening();
+    _voice.stopSpeaking();
     _input.dispose();
     _scroll.dispose();
     super.dispose();
@@ -75,6 +141,8 @@ class _AssistantTabState extends ConsumerState<AssistantTab> {
     if (pid != _patientId) {
       // Never show one patient's conversation under another patient.
       _patientId = pid;
+      _voice.stopSpeaking();
+      _speakingIndex = null;
       _messages.clear();
       _reportId = null;
       _picked = false;
@@ -92,23 +160,23 @@ class _AssistantTabState extends ConsumerState<AssistantTab> {
         constraints: const BoxConstraints(maxWidth: 860),
         child: Column(
           children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
-              child: Row(
-                children: [
-                  const Icon(Icons.chat_bubble_outline, color: MV.current),
-                  const SizedBox(width: 10),
-                  Text(
-                    'Assistant',
-                    style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                      fontWeight: FontWeight.w700,
+            LayoutBuilder(
+              builder: (context, c) {
+                final narrow = c.maxWidth < 560;
+                final title = Row(
+                  children: [
+                    const Icon(Icons.chat_bubble_outline, color: MV.current),
+                    const SizedBox(width: 10),
+                    Text(
+                      'Assistant',
+                      style: Theme.of(context).textTheme.headlineSmall
+                          ?.copyWith(fontWeight: FontWeight.w700),
                     ),
-                  ),
-                  const Spacer(),
-                  if (ready.isNotEmpty)
-                    SizedBox(
-                      width: 340,
-                      child: DropdownButtonFormField<int>(
+                  ],
+                );
+                final picker = ready.isEmpty
+                    ? null
+                    : DropdownButtonFormField<int>(
                         // initialValue is read once; re-create when the selection moves.
                         key: ValueKey('$pid-$_reportId'),
                         initialValue: _reportId,
@@ -131,10 +199,30 @@ class _AssistantTabState extends ConsumerState<AssistantTab> {
                           _reportId = v;
                           _picked = true;
                         }),
-                      ),
-                    ),
-                ],
-              ),
+                      );
+                return Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+                  child: narrow
+                      ? Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            title,
+                            if (picker != null) ...[
+                              const SizedBox(height: 8),
+                              picker,
+                            ],
+                          ],
+                        )
+                      : Row(
+                          children: [
+                            title,
+                            const Spacer(),
+                            if (picker != null)
+                              SizedBox(width: 340, child: picker),
+                          ],
+                        ),
+                );
+              },
             ),
             Expanded(
               child: _messages.isEmpty
@@ -172,6 +260,10 @@ class _AssistantTabState extends ConsumerState<AssistantTab> {
                       itemBuilder: (_, i) => _Turn(
                         question: _messages[i].$1,
                         answer: _messages[i].$2,
+                        speaking: _speakingIndex == i,
+                        onSpeak: _voice.canSpeak && _messages[i].$2 != null
+                            ? () => _toggleSpeaking(i, _messages[i].$2!)
+                            : null,
                       ),
                     ),
             ),
@@ -203,8 +295,23 @@ class _AssistantTabState extends ConsumerState<AssistantTab> {
                 decoration: InputDecoration(
                   hintText: _reportId == null
                       ? 'Review a report first'
-                      : 'Ask about this report…',
+                      : (_listening ? 'Listening…' : 'Ask about this report…'),
                   counterText: '',
+                  prefixIcon: _voice.canListen
+                      ? IconButton(
+                          key: const Key('assistant-mic'),
+                          tooltip: _listening
+                              ? 'Stop listening'
+                              : 'Ask by voice',
+                          icon: Icon(
+                            _listening ? Icons.mic : Icons.mic_none,
+                            color: _listening ? MV.amber : MV.muted,
+                          ),
+                          onPressed: _reportId == null || _busy
+                              ? null
+                              : _toggleListening,
+                        )
+                      : null,
                   suffixIcon: IconButton(
                     icon: const Icon(Icons.send_rounded, color: MV.current),
                     onPressed: () => _ask(_input.text),
@@ -220,9 +327,16 @@ class _AssistantTabState extends ConsumerState<AssistantTab> {
 }
 
 class _Turn extends StatelessWidget {
-  const _Turn({required this.question, required this.answer});
+  const _Turn({
+    required this.question,
+    required this.answer,
+    this.speaking = false,
+    this.onSpeak,
+  });
   final String question;
   final GuidanceAnswer? answer;
+  final bool speaking;
+  final VoidCallback? onSpeak;
 
   @override
   Widget build(BuildContext context) {
@@ -256,7 +370,7 @@ class _Turn extends StatelessWidget {
         Align(
           alignment: Alignment.centerRight,
           child: Container(
-            margin: const EdgeInsets.only(top: 12, left: 80),
+            margin: const EdgeInsets.only(top: 12, left: 48),
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
             decoration: BoxDecoration(
               color: MV.current.withValues(alpha: 0.16),
@@ -268,7 +382,7 @@ class _Turn extends StatelessWidget {
         Align(
           alignment: Alignment.centerLeft,
           child: Container(
-            margin: const EdgeInsets.only(top: 8, right: 60),
+            margin: const EdgeInsets.only(top: 8, right: 24),
             padding: const EdgeInsets.all(14),
             decoration: BoxDecoration(
               color: MV.surface,
@@ -344,9 +458,31 @@ class _Turn extends StatelessWidget {
                         ),
                       ],
                       const SizedBox(height: 10),
-                      Text(
-                        'Educational explanation, not a diagnosis · ${a.adapter == 'template-v1' ? 'fixed report-grounded text (no AI provider)' : a.adapter}',
-                        style: const TextStyle(color: MV.muted, fontSize: 11),
+                      Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              'Educational explanation, not a diagnosis · ${a.adapter == 'template-v1' ? 'fixed report-grounded text (no AI provider)' : a.adapter}',
+                              style: const TextStyle(
+                                color: MV.muted,
+                                fontSize: 11,
+                              ),
+                            ),
+                          ),
+                          if (onSpeak != null)
+                            IconButton(
+                              tooltip: speaking ? 'Stop reading' : 'Read aloud',
+                              visualDensity: VisualDensity.compact,
+                              icon: Icon(
+                                speaking
+                                    ? Icons.stop_circle_outlined
+                                    : Icons.volume_up_outlined,
+                                size: 20,
+                                color: MV.current,
+                              ),
+                              onPressed: onSpeak,
+                            ),
+                        ],
                       ),
                     ],
                   ),

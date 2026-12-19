@@ -30,9 +30,11 @@ Status and logs: `scloud status live`, `scloud log --since 10m` (from `backend/m
 | Findings on the 3D | Dots on the reported organ part (teal = current report, slate = past, fading with age, amber = suspected/uncertain); click a dot → the report sentence. Lab-only reports never change an organ's look. |
 | Add report | Upload (consent → PDF/JPG/PNG → optional report date) or **demo report library** (pre-labelled demo extraction, no AI) → one review card → *Confirm* → camera flies to the organ. |
 | Records | Month-grouped timeline, organ/status filters, search, report sheet with quotes, verification marks, per-finding review menu, delete. |
-| Assistant | Chat about one reviewed report; four-part answers with citation chips; boundary messages for diagnosis/treatment/dosage; template explainer (no AI provider). |
+| Assistant | Chat about one reviewed report; four-part answers with citation chips; boundary messages for diagnosis/treatment/dosage; template explainer (no AI provider). **Voice:** mic button to ask by voice and a speaker button to read any answer aloud (browser Web Speech API, no key; hidden where the browser lacks it). |
 | Data | Generated synthetic dataset: 1,000 patients, 10,000 reports (9,994 imported; the rest form the hero patients' demo library), ~25k findings with verifiable quotes. Hero patients: Ava Sterling (liver), Rohan Iyer (heart), Lena Ortiz (mixed). |
-| Not done | Gemini live test (no key), real auth. Deployed to Serverpod Cloud (see above). |
+| Phone layout | At 375 px the mode switch is icon-only, the assistant's report picker moves under the title, and organ cards scroll sideways (covered by a widget test). |
+| CI | GitHub Actions: server analyze + `dart test`, app analyze + `flutter test`, web release build. |
+| Not done | Gemini live test and LLM-written answers (need a key), real sign-in (needs an email sender), streaming progress + shared view (P10). Deployed to Serverpod Cloud (see above). |
 
 ## Layout
 

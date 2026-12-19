@@ -151,4 +151,37 @@ void main() {
     expect(find.text('Echocardiogram (synthetic demo)'), findsOneWidget);
     expect(find.text('Pre-labelled demo extraction (no AI)'), findsOneWidget);
   });
+
+  testWidgets('phone width (375 px): app bar and assistant fit without overflow', (tester) async {
+    tester.view.physicalSize = const Size(375, 812);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          clientProvider.overrideWithValue(Client('http://localhost:8180/')),
+          patientsProvider.overrideWith((ref) async => [_patient]),
+          bodyStateProvider.overrideWith((ref, id) async => _bodyState),
+          trendsProvider.overrideWith((ref, id) async => _trends),
+          timelineProvider.overrideWith((ref, id) async => const <ReportDetail>[]),
+          demoLibraryProvider.overrideWith((ref, id) async => const <DemoReportItem>[]),
+        ],
+        child: MaterialApp(theme: ThemeData.dark(useMaterial3: true), home: const HomeShell()),
+      ),
+    );
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 50));
+
+    // Icon-only mode switch on phones.
+    expect(find.byKey(const Key('mode-switch')), findsOneWidget);
+    expect(find.descendant(of: find.byKey(const Key('mode-switch')), matching: find.text('Heart')), findsNothing);
+    expect(tester.takeException(), isNull);
+
+    await tester.tap(find.text('Assistant'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 50));
+    expect(find.text('Ask what a term in your report means.'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
 }

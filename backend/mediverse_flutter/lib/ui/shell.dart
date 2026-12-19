@@ -19,7 +19,10 @@ class HomeShell extends ConsumerWidget {
     final patient = ref.watch(activePatientProvider);
     final patients = ref.watch(patientsProvider);
     final mode = ref.watch(modeProvider);
-    final wide = MediaQuery.sizeOf(context).width >= 900;
+    final width = MediaQuery.sizeOf(context).width;
+    final wide = width >= 900;
+    // On phones the mode switch shows icons only, so the app bar fits 375 px.
+    final compact = width < 600;
 
     if (patients.hasError) {
       return Scaffold(
@@ -40,7 +43,7 @@ class HomeShell extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        titleSpacing: 16,
+        titleSpacing: compact ? 8 : 16,
         title: Row(
           children: [
             Container(
@@ -58,11 +61,13 @@ class HomeShell extends ConsumerWidget {
                 color: Colors.white,
               ),
             ),
-            const SizedBox(width: 10),
-            const Text(
-              'MediVerse',
-              style: TextStyle(fontWeight: FontWeight.w700),
-            ),
+            if (!compact || tab != 0) ...[
+              const SizedBox(width: 10),
+              const Text(
+                'MediVerse',
+                style: TextStyle(fontWeight: FontWeight.w700),
+              ),
+            ],
             if (wide) ...[
               const SizedBox(width: 18),
               InkWell(
@@ -95,21 +100,24 @@ class HomeShell extends ConsumerWidget {
               key: const Key('mode-switch'),
               showSelectedIcon: false,
               style: const ButtonStyle(visualDensity: VisualDensity.compact),
-              segments: const [
+              segments: [
                 ButtonSegment(
                   value: 'body',
-                  icon: Icon(Icons.accessibility_new, size: 16),
-                  label: Text('Body'),
+                  icon: const Icon(Icons.accessibility_new, size: 16),
+                  label: compact ? null : const Text('Body'),
+                  tooltip: compact ? 'Body' : null,
                 ),
                 ButtonSegment(
                   value: 'heart',
-                  icon: Icon(Icons.favorite_border, size: 16),
-                  label: Text('Heart'),
+                  icon: const Icon(Icons.favorite_border, size: 16),
+                  label: compact ? null : const Text('Heart'),
+                  tooltip: compact ? 'Heart' : null,
                 ),
                 ButtonSegment(
                   value: 'liver',
-                  icon: Icon(Icons.water_drop_outlined, size: 16),
-                  label: Text('Liver'),
+                  icon: const Icon(Icons.water_drop_outlined, size: 16),
+                  label: compact ? null : const Text('Liver'),
+                  tooltip: compact ? 'Liver' : null,
                 ),
               ],
               selected: {mode},
@@ -119,7 +127,7 @@ class HomeShell extends ConsumerWidget {
               },
             ),
           if (tab < 2) ...[
-            const SizedBox(width: 12),
+            SizedBox(width: compact ? 6 : 12),
             if (wide)
               FilledButton.icon(
                 key: const Key('add-report'),
@@ -146,7 +154,7 @@ class HomeShell extends ConsumerWidget {
                 onPressed: () => showAddReport(context, ref, patient.id!),
               ),
           ],
-          const SizedBox(width: 12),
+          SizedBox(width: compact ? 0 : 12),
           IconButton(
             key: const Key('profile-button'),
             tooltip: 'Profile',
