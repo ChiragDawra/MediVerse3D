@@ -22,15 +22,32 @@ class OrganCards extends ConsumerWidget {
       error: (e, _) => Center(child: Text(errorText(e))),
       data: (list) {
         OrganTrend? t(String o) => list.where((x) => x.organ == o).firstOrNull;
-        return Row(
-          children: [
-            for (final organ in ['body', 'heart', 'liver']) ...[
-              Expanded(
-                child: _OrganCard(organ: organ, trend: t(organ)),
-              ),
-              if (organ != 'liver') const SizedBox(width: 12),
-            ],
-          ],
+        const organs = ['body', 'heart', 'liver'];
+        return LayoutBuilder(
+          builder: (context, c) {
+            // Phones: cards keep a readable width and scroll sideways.
+            if (c.maxWidth < 720) {
+              return ListView.separated(
+                scrollDirection: Axis.horizontal,
+                itemCount: organs.length,
+                separatorBuilder: (_, _) => const SizedBox(width: 12),
+                itemBuilder: (_, i) => SizedBox(
+                  width: 260,
+                  child: _OrganCard(organ: organs[i], trend: t(organs[i])),
+                ),
+              );
+            }
+            return Row(
+              children: [
+                for (final organ in organs) ...[
+                  Expanded(
+                    child: _OrganCard(organ: organ, trend: t(organ)),
+                  ),
+                  if (organ != 'liver') const SizedBox(width: 12),
+                ],
+              ],
+            );
+          },
         );
       },
     );
@@ -74,9 +91,12 @@ class _OrganCard extends ConsumerWidget {
                 children: [
                   Icon(organIcon(organ), size: 18, color: color),
                   const SizedBox(width: 6),
-                  Text(
-                    _names[organ]!,
-                    style: const TextStyle(fontWeight: FontWeight.w700),
+                  Flexible(
+                    child: Text(
+                      _names[organ]!,
+                      style: const TextStyle(fontWeight: FontWeight.w700),
+                      overflow: TextOverflow.ellipsis,
+                    ),
                   ),
                   const SizedBox(width: 6),
                   Pill('${trend?.reportCount ?? 0} reports'),
@@ -98,6 +118,8 @@ class _OrganCard extends ConsumerWidget {
               const SizedBox(height: 2),
               if (series != null && last != null)
                 Text.rich(
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   TextSpan(
                     children: [
                       TextSpan(
